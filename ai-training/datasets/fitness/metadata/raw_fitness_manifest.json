@@ -1,0 +1,6002 @@
+[
+  {
+    "filename": "pushups_001.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_001.jpg",
+    "exercise": "pushups",
+    "sample_id": 1,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_002.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_002.jpg",
+    "exercise": "pushups",
+    "sample_id": 2,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_003.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_003.jpg",
+    "exercise": "pushups",
+    "sample_id": 3,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_004.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_004.jpg",
+    "exercise": "pushups",
+    "sample_id": 4,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_005.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_005.jpg",
+    "exercise": "pushups",
+    "sample_id": 5,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_006.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_006.jpg",
+    "exercise": "pushups",
+    "sample_id": 6,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_007.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_007.jpg",
+    "exercise": "pushups",
+    "sample_id": 7,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_008.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_008.jpg",
+    "exercise": "pushups",
+    "sample_id": 8,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_009.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_009.jpg",
+    "exercise": "pushups",
+    "sample_id": 9,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_010.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_010.jpg",
+    "exercise": "pushups",
+    "sample_id": 10,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_011.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_011.jpg",
+    "exercise": "pushups",
+    "sample_id": 11,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_012.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_012.jpg",
+    "exercise": "pushups",
+    "sample_id": 12,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_013.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_013.jpg",
+    "exercise": "pushups",
+    "sample_id": 13,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_014.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_014.jpg",
+    "exercise": "pushups",
+    "sample_id": 14,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_015.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_015.jpg",
+    "exercise": "pushups",
+    "sample_id": 15,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_016.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_016.jpg",
+    "exercise": "pushups",
+    "sample_id": 16,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_017.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_017.jpg",
+    "exercise": "pushups",
+    "sample_id": 17,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_018.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_018.jpg",
+    "exercise": "pushups",
+    "sample_id": 18,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_019.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_019.jpg",
+    "exercise": "pushups",
+    "sample_id": 19,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_020.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_020.jpg",
+    "exercise": "pushups",
+    "sample_id": 20,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_021.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_021.jpg",
+    "exercise": "pushups",
+    "sample_id": 21,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_022.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_022.jpg",
+    "exercise": "pushups",
+    "sample_id": 22,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_023.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_023.jpg",
+    "exercise": "pushups",
+    "sample_id": 23,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_024.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_024.jpg",
+    "exercise": "pushups",
+    "sample_id": 24,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_025.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_025.jpg",
+    "exercise": "pushups",
+    "sample_id": 25,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_026.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_026.jpg",
+    "exercise": "pushups",
+    "sample_id": 26,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_027.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_027.jpg",
+    "exercise": "pushups",
+    "sample_id": 27,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_028.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_028.jpg",
+    "exercise": "pushups",
+    "sample_id": 28,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_029.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_029.jpg",
+    "exercise": "pushups",
+    "sample_id": 29,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_030.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_030.jpg",
+    "exercise": "pushups",
+    "sample_id": 30,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_031.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_031.jpg",
+    "exercise": "pushups",
+    "sample_id": 31,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_032.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_032.jpg",
+    "exercise": "pushups",
+    "sample_id": 32,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_033.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_033.jpg",
+    "exercise": "pushups",
+    "sample_id": 33,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_034.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_034.jpg",
+    "exercise": "pushups",
+    "sample_id": 34,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_035.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_035.jpg",
+    "exercise": "pushups",
+    "sample_id": 35,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_036.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_036.jpg",
+    "exercise": "pushups",
+    "sample_id": 36,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_037.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_037.jpg",
+    "exercise": "pushups",
+    "sample_id": 37,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_038.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_038.jpg",
+    "exercise": "pushups",
+    "sample_id": 38,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_039.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_039.jpg",
+    "exercise": "pushups",
+    "sample_id": 39,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_040.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_040.jpg",
+    "exercise": "pushups",
+    "sample_id": 40,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_041.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_041.jpg",
+    "exercise": "pushups",
+    "sample_id": 41,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_042.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_042.jpg",
+    "exercise": "pushups",
+    "sample_id": 42,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_043.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_043.jpg",
+    "exercise": "pushups",
+    "sample_id": 43,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_044.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_044.jpg",
+    "exercise": "pushups",
+    "sample_id": 44,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_045.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_045.jpg",
+    "exercise": "pushups",
+    "sample_id": 45,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_046.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_046.jpg",
+    "exercise": "pushups",
+    "sample_id": 46,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_047.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_047.jpg",
+    "exercise": "pushups",
+    "sample_id": 47,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_048.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_048.jpg",
+    "exercise": "pushups",
+    "sample_id": 48,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_049.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_049.jpg",
+    "exercise": "pushups",
+    "sample_id": 49,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pushups_050.jpg",
+    "relative_path": "fitness\\raw\\pushups\\pushups_050.jpg",
+    "exercise": "pushups",
+    "sample_id": 50,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_001.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_001.jpg",
+    "exercise": "squats",
+    "sample_id": 1,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_002.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_002.jpg",
+    "exercise": "squats",
+    "sample_id": 2,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_003.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_003.jpg",
+    "exercise": "squats",
+    "sample_id": 3,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_004.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_004.jpg",
+    "exercise": "squats",
+    "sample_id": 4,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_005.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_005.jpg",
+    "exercise": "squats",
+    "sample_id": 5,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_006.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_006.jpg",
+    "exercise": "squats",
+    "sample_id": 6,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_007.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_007.jpg",
+    "exercise": "squats",
+    "sample_id": 7,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_008.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_008.jpg",
+    "exercise": "squats",
+    "sample_id": 8,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_009.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_009.jpg",
+    "exercise": "squats",
+    "sample_id": 9,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_010.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_010.jpg",
+    "exercise": "squats",
+    "sample_id": 10,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_011.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_011.jpg",
+    "exercise": "squats",
+    "sample_id": 11,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_012.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_012.jpg",
+    "exercise": "squats",
+    "sample_id": 12,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_013.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_013.jpg",
+    "exercise": "squats",
+    "sample_id": 13,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_014.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_014.jpg",
+    "exercise": "squats",
+    "sample_id": 14,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_015.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_015.jpg",
+    "exercise": "squats",
+    "sample_id": 15,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_016.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_016.jpg",
+    "exercise": "squats",
+    "sample_id": 16,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_017.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_017.jpg",
+    "exercise": "squats",
+    "sample_id": 17,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_018.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_018.jpg",
+    "exercise": "squats",
+    "sample_id": 18,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_019.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_019.jpg",
+    "exercise": "squats",
+    "sample_id": 19,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_020.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_020.jpg",
+    "exercise": "squats",
+    "sample_id": 20,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_021.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_021.jpg",
+    "exercise": "squats",
+    "sample_id": 21,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_022.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_022.jpg",
+    "exercise": "squats",
+    "sample_id": 22,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_023.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_023.jpg",
+    "exercise": "squats",
+    "sample_id": 23,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_024.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_024.jpg",
+    "exercise": "squats",
+    "sample_id": 24,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_025.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_025.jpg",
+    "exercise": "squats",
+    "sample_id": 25,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_026.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_026.jpg",
+    "exercise": "squats",
+    "sample_id": 26,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_027.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_027.jpg",
+    "exercise": "squats",
+    "sample_id": 27,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_028.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_028.jpg",
+    "exercise": "squats",
+    "sample_id": 28,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_029.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_029.jpg",
+    "exercise": "squats",
+    "sample_id": 29,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_030.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_030.jpg",
+    "exercise": "squats",
+    "sample_id": 30,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_031.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_031.jpg",
+    "exercise": "squats",
+    "sample_id": 31,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_032.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_032.jpg",
+    "exercise": "squats",
+    "sample_id": 32,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_033.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_033.jpg",
+    "exercise": "squats",
+    "sample_id": 33,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_034.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_034.jpg",
+    "exercise": "squats",
+    "sample_id": 34,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_035.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_035.jpg",
+    "exercise": "squats",
+    "sample_id": 35,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_036.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_036.jpg",
+    "exercise": "squats",
+    "sample_id": 36,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_037.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_037.jpg",
+    "exercise": "squats",
+    "sample_id": 37,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_038.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_038.jpg",
+    "exercise": "squats",
+    "sample_id": 38,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_039.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_039.jpg",
+    "exercise": "squats",
+    "sample_id": 39,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_040.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_040.jpg",
+    "exercise": "squats",
+    "sample_id": 40,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_041.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_041.jpg",
+    "exercise": "squats",
+    "sample_id": 41,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_042.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_042.jpg",
+    "exercise": "squats",
+    "sample_id": 42,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_043.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_043.jpg",
+    "exercise": "squats",
+    "sample_id": 43,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_044.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_044.jpg",
+    "exercise": "squats",
+    "sample_id": 44,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_045.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_045.jpg",
+    "exercise": "squats",
+    "sample_id": 45,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_046.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_046.jpg",
+    "exercise": "squats",
+    "sample_id": 46,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_047.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_047.jpg",
+    "exercise": "squats",
+    "sample_id": 47,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_048.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_048.jpg",
+    "exercise": "squats",
+    "sample_id": 48,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_049.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_049.jpg",
+    "exercise": "squats",
+    "sample_id": 49,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "squats_050.jpg",
+    "relative_path": "fitness\\raw\\squats\\squats_050.jpg",
+    "exercise": "squats",
+    "sample_id": 50,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_001.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_001.jpg",
+    "exercise": "bench_press",
+    "sample_id": 1,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_002.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_002.jpg",
+    "exercise": "bench_press",
+    "sample_id": 2,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_003.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_003.jpg",
+    "exercise": "bench_press",
+    "sample_id": 3,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_004.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_004.jpg",
+    "exercise": "bench_press",
+    "sample_id": 4,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_005.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_005.jpg",
+    "exercise": "bench_press",
+    "sample_id": 5,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_006.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_006.jpg",
+    "exercise": "bench_press",
+    "sample_id": 6,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_007.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_007.jpg",
+    "exercise": "bench_press",
+    "sample_id": 7,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_008.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_008.jpg",
+    "exercise": "bench_press",
+    "sample_id": 8,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_009.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_009.jpg",
+    "exercise": "bench_press",
+    "sample_id": 9,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_010.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_010.jpg",
+    "exercise": "bench_press",
+    "sample_id": 10,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_011.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_011.jpg",
+    "exercise": "bench_press",
+    "sample_id": 11,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_012.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_012.jpg",
+    "exercise": "bench_press",
+    "sample_id": 12,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_013.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_013.jpg",
+    "exercise": "bench_press",
+    "sample_id": 13,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_014.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_014.jpg",
+    "exercise": "bench_press",
+    "sample_id": 14,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_015.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_015.jpg",
+    "exercise": "bench_press",
+    "sample_id": 15,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_016.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_016.jpg",
+    "exercise": "bench_press",
+    "sample_id": 16,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_017.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_017.jpg",
+    "exercise": "bench_press",
+    "sample_id": 17,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_018.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_018.jpg",
+    "exercise": "bench_press",
+    "sample_id": 18,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_019.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_019.jpg",
+    "exercise": "bench_press",
+    "sample_id": 19,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_020.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_020.jpg",
+    "exercise": "bench_press",
+    "sample_id": 20,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_021.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_021.jpg",
+    "exercise": "bench_press",
+    "sample_id": 21,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_022.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_022.jpg",
+    "exercise": "bench_press",
+    "sample_id": 22,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_023.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_023.jpg",
+    "exercise": "bench_press",
+    "sample_id": 23,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_024.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_024.jpg",
+    "exercise": "bench_press",
+    "sample_id": 24,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_025.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_025.jpg",
+    "exercise": "bench_press",
+    "sample_id": 25,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_026.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_026.jpg",
+    "exercise": "bench_press",
+    "sample_id": 26,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_027.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_027.jpg",
+    "exercise": "bench_press",
+    "sample_id": 27,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_028.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_028.jpg",
+    "exercise": "bench_press",
+    "sample_id": 28,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_029.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_029.jpg",
+    "exercise": "bench_press",
+    "sample_id": 29,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_030.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_030.jpg",
+    "exercise": "bench_press",
+    "sample_id": 30,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_031.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_031.jpg",
+    "exercise": "bench_press",
+    "sample_id": 31,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_032.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_032.jpg",
+    "exercise": "bench_press",
+    "sample_id": 32,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_033.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_033.jpg",
+    "exercise": "bench_press",
+    "sample_id": 33,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_034.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_034.jpg",
+    "exercise": "bench_press",
+    "sample_id": 34,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_035.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_035.jpg",
+    "exercise": "bench_press",
+    "sample_id": 35,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_036.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_036.jpg",
+    "exercise": "bench_press",
+    "sample_id": 36,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_037.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_037.jpg",
+    "exercise": "bench_press",
+    "sample_id": 37,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_038.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_038.jpg",
+    "exercise": "bench_press",
+    "sample_id": 38,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_039.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_039.jpg",
+    "exercise": "bench_press",
+    "sample_id": 39,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_040.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_040.jpg",
+    "exercise": "bench_press",
+    "sample_id": 40,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_041.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_041.jpg",
+    "exercise": "bench_press",
+    "sample_id": 41,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_042.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_042.jpg",
+    "exercise": "bench_press",
+    "sample_id": 42,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_043.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_043.jpg",
+    "exercise": "bench_press",
+    "sample_id": 43,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_044.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_044.jpg",
+    "exercise": "bench_press",
+    "sample_id": 44,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_045.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_045.jpg",
+    "exercise": "bench_press",
+    "sample_id": 45,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_046.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_046.jpg",
+    "exercise": "bench_press",
+    "sample_id": 46,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_047.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_047.jpg",
+    "exercise": "bench_press",
+    "sample_id": 47,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_048.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_048.jpg",
+    "exercise": "bench_press",
+    "sample_id": 48,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_049.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_049.jpg",
+    "exercise": "bench_press",
+    "sample_id": 49,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bench_press_050.jpg",
+    "relative_path": "fitness\\raw\\bench_press\\bench_press_050.jpg",
+    "exercise": "bench_press",
+    "sample_id": 50,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_001.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_001.jpg",
+    "exercise": "deadlift",
+    "sample_id": 1,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_002.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_002.jpg",
+    "exercise": "deadlift",
+    "sample_id": 2,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_003.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_003.jpg",
+    "exercise": "deadlift",
+    "sample_id": 3,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_004.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_004.jpg",
+    "exercise": "deadlift",
+    "sample_id": 4,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_005.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_005.jpg",
+    "exercise": "deadlift",
+    "sample_id": 5,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_006.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_006.jpg",
+    "exercise": "deadlift",
+    "sample_id": 6,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_007.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_007.jpg",
+    "exercise": "deadlift",
+    "sample_id": 7,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_008.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_008.jpg",
+    "exercise": "deadlift",
+    "sample_id": 8,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_009.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_009.jpg",
+    "exercise": "deadlift",
+    "sample_id": 9,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_010.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_010.jpg",
+    "exercise": "deadlift",
+    "sample_id": 10,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_011.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_011.jpg",
+    "exercise": "deadlift",
+    "sample_id": 11,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_012.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_012.jpg",
+    "exercise": "deadlift",
+    "sample_id": 12,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_013.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_013.jpg",
+    "exercise": "deadlift",
+    "sample_id": 13,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_014.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_014.jpg",
+    "exercise": "deadlift",
+    "sample_id": 14,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_015.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_015.jpg",
+    "exercise": "deadlift",
+    "sample_id": 15,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_016.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_016.jpg",
+    "exercise": "deadlift",
+    "sample_id": 16,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_017.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_017.jpg",
+    "exercise": "deadlift",
+    "sample_id": 17,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_018.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_018.jpg",
+    "exercise": "deadlift",
+    "sample_id": 18,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_019.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_019.jpg",
+    "exercise": "deadlift",
+    "sample_id": 19,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_020.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_020.jpg",
+    "exercise": "deadlift",
+    "sample_id": 20,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_021.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_021.jpg",
+    "exercise": "deadlift",
+    "sample_id": 21,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_022.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_022.jpg",
+    "exercise": "deadlift",
+    "sample_id": 22,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_023.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_023.jpg",
+    "exercise": "deadlift",
+    "sample_id": 23,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_024.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_024.jpg",
+    "exercise": "deadlift",
+    "sample_id": 24,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_025.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_025.jpg",
+    "exercise": "deadlift",
+    "sample_id": 25,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_026.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_026.jpg",
+    "exercise": "deadlift",
+    "sample_id": 26,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_027.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_027.jpg",
+    "exercise": "deadlift",
+    "sample_id": 27,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_028.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_028.jpg",
+    "exercise": "deadlift",
+    "sample_id": 28,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_029.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_029.jpg",
+    "exercise": "deadlift",
+    "sample_id": 29,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_030.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_030.jpg",
+    "exercise": "deadlift",
+    "sample_id": 30,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_031.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_031.jpg",
+    "exercise": "deadlift",
+    "sample_id": 31,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_032.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_032.jpg",
+    "exercise": "deadlift",
+    "sample_id": 32,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_033.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_033.jpg",
+    "exercise": "deadlift",
+    "sample_id": 33,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_034.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_034.jpg",
+    "exercise": "deadlift",
+    "sample_id": 34,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_035.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_035.jpg",
+    "exercise": "deadlift",
+    "sample_id": 35,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_036.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_036.jpg",
+    "exercise": "deadlift",
+    "sample_id": 36,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_037.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_037.jpg",
+    "exercise": "deadlift",
+    "sample_id": 37,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_038.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_038.jpg",
+    "exercise": "deadlift",
+    "sample_id": 38,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_039.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_039.jpg",
+    "exercise": "deadlift",
+    "sample_id": 39,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_040.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_040.jpg",
+    "exercise": "deadlift",
+    "sample_id": 40,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_041.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_041.jpg",
+    "exercise": "deadlift",
+    "sample_id": 41,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_042.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_042.jpg",
+    "exercise": "deadlift",
+    "sample_id": 42,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_043.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_043.jpg",
+    "exercise": "deadlift",
+    "sample_id": 43,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_044.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_044.jpg",
+    "exercise": "deadlift",
+    "sample_id": 44,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_045.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_045.jpg",
+    "exercise": "deadlift",
+    "sample_id": 45,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_046.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_046.jpg",
+    "exercise": "deadlift",
+    "sample_id": 46,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_047.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_047.jpg",
+    "exercise": "deadlift",
+    "sample_id": 47,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_048.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_048.jpg",
+    "exercise": "deadlift",
+    "sample_id": 48,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_049.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_049.jpg",
+    "exercise": "deadlift",
+    "sample_id": 49,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "deadlift_050.jpg",
+    "relative_path": "fitness\\raw\\deadlift\\deadlift_050.jpg",
+    "exercise": "deadlift",
+    "sample_id": 50,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_001.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_001.jpg",
+    "exercise": "pullups",
+    "sample_id": 1,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_002.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_002.jpg",
+    "exercise": "pullups",
+    "sample_id": 2,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_003.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_003.jpg",
+    "exercise": "pullups",
+    "sample_id": 3,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_004.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_004.jpg",
+    "exercise": "pullups",
+    "sample_id": 4,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_005.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_005.jpg",
+    "exercise": "pullups",
+    "sample_id": 5,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_006.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_006.jpg",
+    "exercise": "pullups",
+    "sample_id": 6,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_007.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_007.jpg",
+    "exercise": "pullups",
+    "sample_id": 7,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_008.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_008.jpg",
+    "exercise": "pullups",
+    "sample_id": 8,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_009.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_009.jpg",
+    "exercise": "pullups",
+    "sample_id": 9,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_010.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_010.jpg",
+    "exercise": "pullups",
+    "sample_id": 10,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_011.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_011.jpg",
+    "exercise": "pullups",
+    "sample_id": 11,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_012.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_012.jpg",
+    "exercise": "pullups",
+    "sample_id": 12,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_013.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_013.jpg",
+    "exercise": "pullups",
+    "sample_id": 13,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_014.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_014.jpg",
+    "exercise": "pullups",
+    "sample_id": 14,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_015.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_015.jpg",
+    "exercise": "pullups",
+    "sample_id": 15,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_016.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_016.jpg",
+    "exercise": "pullups",
+    "sample_id": 16,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_017.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_017.jpg",
+    "exercise": "pullups",
+    "sample_id": 17,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_018.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_018.jpg",
+    "exercise": "pullups",
+    "sample_id": 18,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_019.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_019.jpg",
+    "exercise": "pullups",
+    "sample_id": 19,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_020.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_020.jpg",
+    "exercise": "pullups",
+    "sample_id": 20,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_021.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_021.jpg",
+    "exercise": "pullups",
+    "sample_id": 21,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_022.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_022.jpg",
+    "exercise": "pullups",
+    "sample_id": 22,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_023.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_023.jpg",
+    "exercise": "pullups",
+    "sample_id": 23,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_024.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_024.jpg",
+    "exercise": "pullups",
+    "sample_id": 24,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_025.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_025.jpg",
+    "exercise": "pullups",
+    "sample_id": 25,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_026.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_026.jpg",
+    "exercise": "pullups",
+    "sample_id": 26,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_027.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_027.jpg",
+    "exercise": "pullups",
+    "sample_id": 27,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_028.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_028.jpg",
+    "exercise": "pullups",
+    "sample_id": 28,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_029.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_029.jpg",
+    "exercise": "pullups",
+    "sample_id": 29,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_030.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_030.jpg",
+    "exercise": "pullups",
+    "sample_id": 30,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_031.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_031.jpg",
+    "exercise": "pullups",
+    "sample_id": 31,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_032.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_032.jpg",
+    "exercise": "pullups",
+    "sample_id": 32,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_033.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_033.jpg",
+    "exercise": "pullups",
+    "sample_id": 33,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_034.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_034.jpg",
+    "exercise": "pullups",
+    "sample_id": 34,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_035.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_035.jpg",
+    "exercise": "pullups",
+    "sample_id": 35,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_036.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_036.jpg",
+    "exercise": "pullups",
+    "sample_id": 36,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_037.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_037.jpg",
+    "exercise": "pullups",
+    "sample_id": 37,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_038.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_038.jpg",
+    "exercise": "pullups",
+    "sample_id": 38,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_039.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_039.jpg",
+    "exercise": "pullups",
+    "sample_id": 39,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_040.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_040.jpg",
+    "exercise": "pullups",
+    "sample_id": 40,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_041.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_041.jpg",
+    "exercise": "pullups",
+    "sample_id": 41,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_042.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_042.jpg",
+    "exercise": "pullups",
+    "sample_id": 42,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_043.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_043.jpg",
+    "exercise": "pullups",
+    "sample_id": 43,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_044.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_044.jpg",
+    "exercise": "pullups",
+    "sample_id": 44,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_045.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_045.jpg",
+    "exercise": "pullups",
+    "sample_id": 45,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_046.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_046.jpg",
+    "exercise": "pullups",
+    "sample_id": 46,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_047.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_047.jpg",
+    "exercise": "pullups",
+    "sample_id": 47,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_048.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_048.jpg",
+    "exercise": "pullups",
+    "sample_id": 48,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_049.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_049.jpg",
+    "exercise": "pullups",
+    "sample_id": 49,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "pullups_050.jpg",
+    "relative_path": "fitness\\raw\\pullups\\pullups_050.jpg",
+    "exercise": "pullups",
+    "sample_id": 50,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_001.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_001.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 1,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_002.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_002.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 2,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_003.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_003.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 3,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_004.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_004.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 4,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_005.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_005.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 5,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_006.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_006.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 6,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_007.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_007.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 7,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_008.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_008.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 8,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_009.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_009.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 9,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_010.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_010.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 10,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_011.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_011.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 11,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_012.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_012.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 12,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_013.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_013.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 13,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_014.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_014.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 14,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_015.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_015.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 15,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_016.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_016.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 16,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_017.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_017.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 17,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_018.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_018.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 18,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_019.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_019.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 19,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_020.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_020.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 20,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_021.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_021.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 21,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_022.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_022.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 22,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_023.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_023.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 23,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_024.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_024.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 24,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_025.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_025.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 25,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_026.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_026.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 26,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_027.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_027.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 27,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_028.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_028.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 28,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_029.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_029.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 29,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_030.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_030.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 30,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_031.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_031.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 31,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_032.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_032.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 32,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_033.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_033.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 33,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_034.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_034.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 34,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_035.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_035.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 35,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_036.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_036.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 36,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_037.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_037.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 37,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_038.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_038.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 38,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_039.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_039.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 39,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_040.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_040.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 40,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_041.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_041.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 41,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_042.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_042.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 42,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_043.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_043.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 43,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_044.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_044.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 44,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_045.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_045.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 45,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_046.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_046.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 46,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_047.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_047.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 47,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_048.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_048.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 48,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_049.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_049.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 49,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "shoulder_press_050.jpg",
+    "relative_path": "fitness\\raw\\shoulder_press\\shoulder_press_050.jpg",
+    "exercise": "shoulder_press",
+    "sample_id": 50,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_001.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_001.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 1,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_002.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_002.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 2,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_003.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_003.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 3,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_004.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_004.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 4,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_005.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_005.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 5,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_006.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_006.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 6,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_007.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_007.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 7,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_008.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_008.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 8,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_009.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_009.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 9,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_010.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_010.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 10,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_011.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_011.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 11,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_012.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_012.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 12,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_013.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_013.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 13,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_014.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_014.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 14,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_015.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_015.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 15,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_016.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_016.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 16,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_017.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_017.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 17,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_018.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_018.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 18,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_019.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_019.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 19,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_020.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_020.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 20,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_021.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_021.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 21,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_022.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_022.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 22,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_023.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_023.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 23,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_024.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_024.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 24,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_025.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_025.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 25,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_026.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_026.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 26,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_027.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_027.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 27,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_028.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_028.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 28,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_029.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_029.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 29,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_030.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_030.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 30,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_031.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_031.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 31,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_032.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_032.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 32,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_033.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_033.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 33,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_034.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_034.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 34,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_035.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_035.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 35,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_036.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_036.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 36,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_037.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_037.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 37,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_038.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_038.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 38,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_039.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_039.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 39,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_040.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_040.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 40,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_041.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_041.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 41,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_042.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_042.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 42,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_043.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_043.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 43,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_044.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_044.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 44,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_045.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_045.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 45,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_046.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_046.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 46,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_047.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_047.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 47,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_048.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_048.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 48,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_049.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_049.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 49,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "bicep_curls_050.jpg",
+    "relative_path": "fitness\\raw\\bicep_curls\\bicep_curls_050.jpg",
+    "exercise": "bicep_curls",
+    "sample_id": 50,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_001.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_001.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 1,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_002.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_002.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 2,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_003.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_003.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 3,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_004.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_004.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 4,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_005.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_005.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 5,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_006.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_006.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 6,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_007.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_007.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 7,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_008.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_008.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 8,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_009.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_009.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 9,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_010.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_010.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 10,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_011.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_011.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 11,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_012.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_012.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 12,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_013.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_013.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 13,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_014.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_014.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 14,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_015.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_015.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 15,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_016.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_016.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 16,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_017.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_017.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 17,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_018.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_018.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 18,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_019.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_019.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 19,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_020.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_020.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 20,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_021.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_021.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 21,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_022.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_022.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 22,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_023.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_023.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 23,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_024.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_024.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 24,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_025.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_025.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 25,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_026.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_026.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 26,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_027.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_027.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 27,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_028.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_028.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 28,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_029.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_029.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 29,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_030.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_030.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 30,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_031.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_031.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 31,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_032.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_032.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 32,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_033.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_033.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 33,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_034.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_034.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 34,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_035.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_035.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 35,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_036.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_036.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 36,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_037.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_037.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 37,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_038.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_038.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 38,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_039.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_039.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 39,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_040.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_040.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 40,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_041.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_041.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 41,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_042.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_042.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 42,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_043.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_043.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 43,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_044.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_044.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 44,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_045.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_045.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 45,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_046.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_046.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 46,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_047.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_047.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 47,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_048.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_048.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 48,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_049.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_049.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 49,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "tricep_extensions_050.jpg",
+    "relative_path": "fitness\\raw\\tricep_extensions\\tricep_extensions_050.jpg",
+    "exercise": "tricep_extensions",
+    "sample_id": 50,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_001.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_001.jpg",
+    "exercise": "lunges",
+    "sample_id": 1,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_002.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_002.jpg",
+    "exercise": "lunges",
+    "sample_id": 2,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_003.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_003.jpg",
+    "exercise": "lunges",
+    "sample_id": 3,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_004.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_004.jpg",
+    "exercise": "lunges",
+    "sample_id": 4,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_005.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_005.jpg",
+    "exercise": "lunges",
+    "sample_id": 5,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_006.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_006.jpg",
+    "exercise": "lunges",
+    "sample_id": 6,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_007.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_007.jpg",
+    "exercise": "lunges",
+    "sample_id": 7,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_008.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_008.jpg",
+    "exercise": "lunges",
+    "sample_id": 8,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_009.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_009.jpg",
+    "exercise": "lunges",
+    "sample_id": 9,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_010.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_010.jpg",
+    "exercise": "lunges",
+    "sample_id": 10,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_011.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_011.jpg",
+    "exercise": "lunges",
+    "sample_id": 11,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_012.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_012.jpg",
+    "exercise": "lunges",
+    "sample_id": 12,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_013.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_013.jpg",
+    "exercise": "lunges",
+    "sample_id": 13,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_014.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_014.jpg",
+    "exercise": "lunges",
+    "sample_id": 14,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_015.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_015.jpg",
+    "exercise": "lunges",
+    "sample_id": 15,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_016.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_016.jpg",
+    "exercise": "lunges",
+    "sample_id": 16,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_017.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_017.jpg",
+    "exercise": "lunges",
+    "sample_id": 17,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_018.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_018.jpg",
+    "exercise": "lunges",
+    "sample_id": 18,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_019.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_019.jpg",
+    "exercise": "lunges",
+    "sample_id": 19,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_020.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_020.jpg",
+    "exercise": "lunges",
+    "sample_id": 20,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_021.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_021.jpg",
+    "exercise": "lunges",
+    "sample_id": 21,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_022.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_022.jpg",
+    "exercise": "lunges",
+    "sample_id": 22,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_023.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_023.jpg",
+    "exercise": "lunges",
+    "sample_id": 23,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_024.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_024.jpg",
+    "exercise": "lunges",
+    "sample_id": 24,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_025.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_025.jpg",
+    "exercise": "lunges",
+    "sample_id": 25,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_026.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_026.jpg",
+    "exercise": "lunges",
+    "sample_id": 26,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_027.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_027.jpg",
+    "exercise": "lunges",
+    "sample_id": 27,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_028.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_028.jpg",
+    "exercise": "lunges",
+    "sample_id": 28,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_029.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_029.jpg",
+    "exercise": "lunges",
+    "sample_id": 29,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_030.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_030.jpg",
+    "exercise": "lunges",
+    "sample_id": 30,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_031.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_031.jpg",
+    "exercise": "lunges",
+    "sample_id": 31,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_032.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_032.jpg",
+    "exercise": "lunges",
+    "sample_id": 32,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_033.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_033.jpg",
+    "exercise": "lunges",
+    "sample_id": 33,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_034.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_034.jpg",
+    "exercise": "lunges",
+    "sample_id": 34,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_035.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_035.jpg",
+    "exercise": "lunges",
+    "sample_id": 35,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_036.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_036.jpg",
+    "exercise": "lunges",
+    "sample_id": 36,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_037.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_037.jpg",
+    "exercise": "lunges",
+    "sample_id": 37,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_038.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_038.jpg",
+    "exercise": "lunges",
+    "sample_id": 38,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_039.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_039.jpg",
+    "exercise": "lunges",
+    "sample_id": 39,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_040.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_040.jpg",
+    "exercise": "lunges",
+    "sample_id": 40,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_041.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_041.jpg",
+    "exercise": "lunges",
+    "sample_id": 41,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_042.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_042.jpg",
+    "exercise": "lunges",
+    "sample_id": 42,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_043.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_043.jpg",
+    "exercise": "lunges",
+    "sample_id": 43,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_044.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_044.jpg",
+    "exercise": "lunges",
+    "sample_id": 44,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_045.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_045.jpg",
+    "exercise": "lunges",
+    "sample_id": 45,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_046.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_046.jpg",
+    "exercise": "lunges",
+    "sample_id": 46,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_047.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_047.jpg",
+    "exercise": "lunges",
+    "sample_id": 47,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_048.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_048.jpg",
+    "exercise": "lunges",
+    "sample_id": 48,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_049.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_049.jpg",
+    "exercise": "lunges",
+    "sample_id": 49,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "lunges_050.jpg",
+    "relative_path": "fitness\\raw\\lunges\\lunges_050.jpg",
+    "exercise": "lunges",
+    "sample_id": 50,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_001.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_001.jpg",
+    "exercise": "planks",
+    "sample_id": 1,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_002.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_002.jpg",
+    "exercise": "planks",
+    "sample_id": 2,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_003.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_003.jpg",
+    "exercise": "planks",
+    "sample_id": 3,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_004.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_004.jpg",
+    "exercise": "planks",
+    "sample_id": 4,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_005.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_005.jpg",
+    "exercise": "planks",
+    "sample_id": 5,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_006.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_006.jpg",
+    "exercise": "planks",
+    "sample_id": 6,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_007.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_007.jpg",
+    "exercise": "planks",
+    "sample_id": 7,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_008.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_008.jpg",
+    "exercise": "planks",
+    "sample_id": 8,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_009.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_009.jpg",
+    "exercise": "planks",
+    "sample_id": 9,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_010.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_010.jpg",
+    "exercise": "planks",
+    "sample_id": 10,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_011.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_011.jpg",
+    "exercise": "planks",
+    "sample_id": 11,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_012.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_012.jpg",
+    "exercise": "planks",
+    "sample_id": 12,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_013.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_013.jpg",
+    "exercise": "planks",
+    "sample_id": 13,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_014.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_014.jpg",
+    "exercise": "planks",
+    "sample_id": 14,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_015.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_015.jpg",
+    "exercise": "planks",
+    "sample_id": 15,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_016.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_016.jpg",
+    "exercise": "planks",
+    "sample_id": 16,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_017.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_017.jpg",
+    "exercise": "planks",
+    "sample_id": 17,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_018.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_018.jpg",
+    "exercise": "planks",
+    "sample_id": 18,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_019.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_019.jpg",
+    "exercise": "planks",
+    "sample_id": 19,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_020.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_020.jpg",
+    "exercise": "planks",
+    "sample_id": 20,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_021.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_021.jpg",
+    "exercise": "planks",
+    "sample_id": 21,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_022.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_022.jpg",
+    "exercise": "planks",
+    "sample_id": 22,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_023.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_023.jpg",
+    "exercise": "planks",
+    "sample_id": 23,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_024.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_024.jpg",
+    "exercise": "planks",
+    "sample_id": 24,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_025.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_025.jpg",
+    "exercise": "planks",
+    "sample_id": 25,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_026.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_026.jpg",
+    "exercise": "planks",
+    "sample_id": 26,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_027.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_027.jpg",
+    "exercise": "planks",
+    "sample_id": 27,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_028.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_028.jpg",
+    "exercise": "planks",
+    "sample_id": 28,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_029.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_029.jpg",
+    "exercise": "planks",
+    "sample_id": 29,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_030.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_030.jpg",
+    "exercise": "planks",
+    "sample_id": 30,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_031.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_031.jpg",
+    "exercise": "planks",
+    "sample_id": 31,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_032.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_032.jpg",
+    "exercise": "planks",
+    "sample_id": 32,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_033.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_033.jpg",
+    "exercise": "planks",
+    "sample_id": 33,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_034.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_034.jpg",
+    "exercise": "planks",
+    "sample_id": 34,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_035.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_035.jpg",
+    "exercise": "planks",
+    "sample_id": 35,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_036.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_036.jpg",
+    "exercise": "planks",
+    "sample_id": 36,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_037.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_037.jpg",
+    "exercise": "planks",
+    "sample_id": 37,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_038.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_038.jpg",
+    "exercise": "planks",
+    "sample_id": 38,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_039.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_039.jpg",
+    "exercise": "planks",
+    "sample_id": 39,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_040.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_040.jpg",
+    "exercise": "planks",
+    "sample_id": 40,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_041.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_041.jpg",
+    "exercise": "planks",
+    "sample_id": 41,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_042.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_042.jpg",
+    "exercise": "planks",
+    "sample_id": 42,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_043.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_043.jpg",
+    "exercise": "planks",
+    "sample_id": 43,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_044.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_044.jpg",
+    "exercise": "planks",
+    "sample_id": 44,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_045.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_045.jpg",
+    "exercise": "planks",
+    "sample_id": 45,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_046.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_046.jpg",
+    "exercise": "planks",
+    "sample_id": 46,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_047.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_047.jpg",
+    "exercise": "planks",
+    "sample_id": 47,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_048.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_048.jpg",
+    "exercise": "planks",
+    "sample_id": 48,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_049.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_049.jpg",
+    "exercise": "planks",
+    "sample_id": 49,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "planks_050.jpg",
+    "relative_path": "fitness\\raw\\planks\\planks_050.jpg",
+    "exercise": "planks",
+    "sample_id": 50,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_001.jpg",
+    "relative_path": "fitness\\raw\\running\\running_001.jpg",
+    "exercise": "running",
+    "sample_id": 1,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_002.jpg",
+    "relative_path": "fitness\\raw\\running\\running_002.jpg",
+    "exercise": "running",
+    "sample_id": 2,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_003.jpg",
+    "relative_path": "fitness\\raw\\running\\running_003.jpg",
+    "exercise": "running",
+    "sample_id": 3,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_004.jpg",
+    "relative_path": "fitness\\raw\\running\\running_004.jpg",
+    "exercise": "running",
+    "sample_id": 4,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_005.jpg",
+    "relative_path": "fitness\\raw\\running\\running_005.jpg",
+    "exercise": "running",
+    "sample_id": 5,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_006.jpg",
+    "relative_path": "fitness\\raw\\running\\running_006.jpg",
+    "exercise": "running",
+    "sample_id": 6,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_007.jpg",
+    "relative_path": "fitness\\raw\\running\\running_007.jpg",
+    "exercise": "running",
+    "sample_id": 7,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_008.jpg",
+    "relative_path": "fitness\\raw\\running\\running_008.jpg",
+    "exercise": "running",
+    "sample_id": 8,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_009.jpg",
+    "relative_path": "fitness\\raw\\running\\running_009.jpg",
+    "exercise": "running",
+    "sample_id": 9,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_010.jpg",
+    "relative_path": "fitness\\raw\\running\\running_010.jpg",
+    "exercise": "running",
+    "sample_id": 10,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_011.jpg",
+    "relative_path": "fitness\\raw\\running\\running_011.jpg",
+    "exercise": "running",
+    "sample_id": 11,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_012.jpg",
+    "relative_path": "fitness\\raw\\running\\running_012.jpg",
+    "exercise": "running",
+    "sample_id": 12,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_013.jpg",
+    "relative_path": "fitness\\raw\\running\\running_013.jpg",
+    "exercise": "running",
+    "sample_id": 13,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_014.jpg",
+    "relative_path": "fitness\\raw\\running\\running_014.jpg",
+    "exercise": "running",
+    "sample_id": 14,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_015.jpg",
+    "relative_path": "fitness\\raw\\running\\running_015.jpg",
+    "exercise": "running",
+    "sample_id": 15,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_016.jpg",
+    "relative_path": "fitness\\raw\\running\\running_016.jpg",
+    "exercise": "running",
+    "sample_id": 16,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_017.jpg",
+    "relative_path": "fitness\\raw\\running\\running_017.jpg",
+    "exercise": "running",
+    "sample_id": 17,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_018.jpg",
+    "relative_path": "fitness\\raw\\running\\running_018.jpg",
+    "exercise": "running",
+    "sample_id": 18,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_019.jpg",
+    "relative_path": "fitness\\raw\\running\\running_019.jpg",
+    "exercise": "running",
+    "sample_id": 19,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_020.jpg",
+    "relative_path": "fitness\\raw\\running\\running_020.jpg",
+    "exercise": "running",
+    "sample_id": 20,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_021.jpg",
+    "relative_path": "fitness\\raw\\running\\running_021.jpg",
+    "exercise": "running",
+    "sample_id": 21,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_022.jpg",
+    "relative_path": "fitness\\raw\\running\\running_022.jpg",
+    "exercise": "running",
+    "sample_id": 22,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_023.jpg",
+    "relative_path": "fitness\\raw\\running\\running_023.jpg",
+    "exercise": "running",
+    "sample_id": 23,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_024.jpg",
+    "relative_path": "fitness\\raw\\running\\running_024.jpg",
+    "exercise": "running",
+    "sample_id": 24,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_025.jpg",
+    "relative_path": "fitness\\raw\\running\\running_025.jpg",
+    "exercise": "running",
+    "sample_id": 25,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_026.jpg",
+    "relative_path": "fitness\\raw\\running\\running_026.jpg",
+    "exercise": "running",
+    "sample_id": 26,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_027.jpg",
+    "relative_path": "fitness\\raw\\running\\running_027.jpg",
+    "exercise": "running",
+    "sample_id": 27,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_028.jpg",
+    "relative_path": "fitness\\raw\\running\\running_028.jpg",
+    "exercise": "running",
+    "sample_id": 28,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_029.jpg",
+    "relative_path": "fitness\\raw\\running\\running_029.jpg",
+    "exercise": "running",
+    "sample_id": 29,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_030.jpg",
+    "relative_path": "fitness\\raw\\running\\running_030.jpg",
+    "exercise": "running",
+    "sample_id": 30,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_031.jpg",
+    "relative_path": "fitness\\raw\\running\\running_031.jpg",
+    "exercise": "running",
+    "sample_id": 31,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_032.jpg",
+    "relative_path": "fitness\\raw\\running\\running_032.jpg",
+    "exercise": "running",
+    "sample_id": 32,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_033.jpg",
+    "relative_path": "fitness\\raw\\running\\running_033.jpg",
+    "exercise": "running",
+    "sample_id": 33,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_034.jpg",
+    "relative_path": "fitness\\raw\\running\\running_034.jpg",
+    "exercise": "running",
+    "sample_id": 34,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_035.jpg",
+    "relative_path": "fitness\\raw\\running\\running_035.jpg",
+    "exercise": "running",
+    "sample_id": 35,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_036.jpg",
+    "relative_path": "fitness\\raw\\running\\running_036.jpg",
+    "exercise": "running",
+    "sample_id": 36,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_037.jpg",
+    "relative_path": "fitness\\raw\\running\\running_037.jpg",
+    "exercise": "running",
+    "sample_id": 37,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_038.jpg",
+    "relative_path": "fitness\\raw\\running\\running_038.jpg",
+    "exercise": "running",
+    "sample_id": 38,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_039.jpg",
+    "relative_path": "fitness\\raw\\running\\running_039.jpg",
+    "exercise": "running",
+    "sample_id": 39,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_040.jpg",
+    "relative_path": "fitness\\raw\\running\\running_040.jpg",
+    "exercise": "running",
+    "sample_id": 40,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_041.jpg",
+    "relative_path": "fitness\\raw\\running\\running_041.jpg",
+    "exercise": "running",
+    "sample_id": 41,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_042.jpg",
+    "relative_path": "fitness\\raw\\running\\running_042.jpg",
+    "exercise": "running",
+    "sample_id": 42,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_043.jpg",
+    "relative_path": "fitness\\raw\\running\\running_043.jpg",
+    "exercise": "running",
+    "sample_id": 43,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_044.jpg",
+    "relative_path": "fitness\\raw\\running\\running_044.jpg",
+    "exercise": "running",
+    "sample_id": 44,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_045.jpg",
+    "relative_path": "fitness\\raw\\running\\running_045.jpg",
+    "exercise": "running",
+    "sample_id": 45,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_046.jpg",
+    "relative_path": "fitness\\raw\\running\\running_046.jpg",
+    "exercise": "running",
+    "sample_id": 46,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_047.jpg",
+    "relative_path": "fitness\\raw\\running\\running_047.jpg",
+    "exercise": "running",
+    "sample_id": 47,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_048.jpg",
+    "relative_path": "fitness\\raw\\running\\running_048.jpg",
+    "exercise": "running",
+    "sample_id": 48,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_049.jpg",
+    "relative_path": "fitness\\raw\\running\\running_049.jpg",
+    "exercise": "running",
+    "sample_id": 49,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "running_050.jpg",
+    "relative_path": "fitness\\raw\\running\\running_050.jpg",
+    "exercise": "running",
+    "sample_id": 50,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_001.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_001.jpg",
+    "exercise": "walking",
+    "sample_id": 1,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_002.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_002.jpg",
+    "exercise": "walking",
+    "sample_id": 2,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_003.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_003.jpg",
+    "exercise": "walking",
+    "sample_id": 3,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_004.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_004.jpg",
+    "exercise": "walking",
+    "sample_id": 4,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_005.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_005.jpg",
+    "exercise": "walking",
+    "sample_id": 5,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_006.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_006.jpg",
+    "exercise": "walking",
+    "sample_id": 6,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_007.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_007.jpg",
+    "exercise": "walking",
+    "sample_id": 7,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_008.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_008.jpg",
+    "exercise": "walking",
+    "sample_id": 8,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_009.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_009.jpg",
+    "exercise": "walking",
+    "sample_id": 9,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_010.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_010.jpg",
+    "exercise": "walking",
+    "sample_id": 10,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_011.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_011.jpg",
+    "exercise": "walking",
+    "sample_id": 11,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_012.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_012.jpg",
+    "exercise": "walking",
+    "sample_id": 12,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_013.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_013.jpg",
+    "exercise": "walking",
+    "sample_id": 13,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_014.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_014.jpg",
+    "exercise": "walking",
+    "sample_id": 14,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_015.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_015.jpg",
+    "exercise": "walking",
+    "sample_id": 15,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_016.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_016.jpg",
+    "exercise": "walking",
+    "sample_id": 16,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_017.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_017.jpg",
+    "exercise": "walking",
+    "sample_id": 17,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_018.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_018.jpg",
+    "exercise": "walking",
+    "sample_id": 18,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_019.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_019.jpg",
+    "exercise": "walking",
+    "sample_id": 19,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_020.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_020.jpg",
+    "exercise": "walking",
+    "sample_id": 20,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_021.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_021.jpg",
+    "exercise": "walking",
+    "sample_id": 21,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_022.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_022.jpg",
+    "exercise": "walking",
+    "sample_id": 22,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_023.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_023.jpg",
+    "exercise": "walking",
+    "sample_id": 23,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_024.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_024.jpg",
+    "exercise": "walking",
+    "sample_id": 24,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_025.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_025.jpg",
+    "exercise": "walking",
+    "sample_id": 25,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_026.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_026.jpg",
+    "exercise": "walking",
+    "sample_id": 26,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_027.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_027.jpg",
+    "exercise": "walking",
+    "sample_id": 27,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_028.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_028.jpg",
+    "exercise": "walking",
+    "sample_id": 28,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_029.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_029.jpg",
+    "exercise": "walking",
+    "sample_id": 29,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_030.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_030.jpg",
+    "exercise": "walking",
+    "sample_id": 30,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_031.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_031.jpg",
+    "exercise": "walking",
+    "sample_id": 31,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_032.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_032.jpg",
+    "exercise": "walking",
+    "sample_id": 32,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_033.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_033.jpg",
+    "exercise": "walking",
+    "sample_id": 33,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_034.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_034.jpg",
+    "exercise": "walking",
+    "sample_id": 34,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_035.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_035.jpg",
+    "exercise": "walking",
+    "sample_id": 35,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_036.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_036.jpg",
+    "exercise": "walking",
+    "sample_id": 36,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_037.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_037.jpg",
+    "exercise": "walking",
+    "sample_id": 37,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_038.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_038.jpg",
+    "exercise": "walking",
+    "sample_id": 38,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_039.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_039.jpg",
+    "exercise": "walking",
+    "sample_id": 39,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_040.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_040.jpg",
+    "exercise": "walking",
+    "sample_id": 40,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_041.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_041.jpg",
+    "exercise": "walking",
+    "sample_id": 41,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_042.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_042.jpg",
+    "exercise": "walking",
+    "sample_id": 42,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_043.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_043.jpg",
+    "exercise": "walking",
+    "sample_id": 43,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_044.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_044.jpg",
+    "exercise": "walking",
+    "sample_id": 44,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_045.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_045.jpg",
+    "exercise": "walking",
+    "sample_id": 45,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "sagittal_side",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_046.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_046.jpg",
+    "exercise": "walking",
+    "sample_id": 46,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_047.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_047.jpg",
+    "exercise": "walking",
+    "sample_id": 47,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_048.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_048.jpg",
+    "exercise": "walking",
+    "sample_id": 48,
+    "pose_phase": "eccentric",
+    "form_quality": "incorrect_posture",
+    "camera_angle": "oblique_45",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_049.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_049.jpg",
+    "exercise": "walking",
+    "sample_id": 49,
+    "pose_phase": "concentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  },
+  {
+    "filename": "walking_050.jpg",
+    "relative_path": "fitness\\raw\\walking\\walking_050.jpg",
+    "exercise": "walking",
+    "sample_id": 50,
+    "pose_phase": "eccentric",
+    "form_quality": "correct",
+    "camera_angle": "frontal",
+    "dataset_source": "GETFIT_Biomechanical_Fitness_Corpus"
+  }
+]

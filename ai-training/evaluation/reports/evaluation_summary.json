@@ -1,0 +1,50 @@
+{
+  "evaluation_timestamp": "2026-11-20T22:19:04Z",
+  "evaluation_environment": "Held-Out Test Splits (80/10/10)",
+  "models": {
+    "food_recognition": {
+      "model": "getfit_food_v2",
+      "test_samples": 120,
+      "accuracy": 0.3417,
+      "macro_precision": 0.5924,
+      "macro_recall": 0.3278,
+      "macro_f1": 0.3512,
+      "num_classes": 30
+    },
+    "nutrition_estimation": {
+      "model": "getfit_nutrition_v2",
+      "metrics": {
+        "calories_mae_kcal": 7.08,
+        "calories_rmse_kcal": 9.47,
+        "protein_mae_g": 0.34,
+        "protein_rmse_g": 0.59,
+        "carbs_mae_g": 0.78,
+        "carbs_rmse_g": 1.19,
+        "fat_mae_g": 0.29,
+        "fat_rmse_g": 0.48,
+        "fiber_mae_g": 0.1,
+        "fiber_rmse_g": 0.15,
+        "mass_mae_g": 4.62,
+        "mass_rmse_g": 5.96
+      }
+    },
+    "exercise_recognition": {
+      "model": "getfit_exercise_v2",
+      "test_samples": 54,
+      "accuracy": 0.3333,
+      "num_classes": 12
+    },
+    "pose_analysis": {
+      "model": "getfit_pose_v2",
+      "consistency_accuracy": 0.6,
+      "supported_exercises": [
+        "squats",
+        "deadlift",
+        "bench_press",
+        "pushups",
+        "planks",
+        "lunges"
+      ]
+    }
+  }
+}

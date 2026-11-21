@@ -1,0 +1,93 @@
+{
+  "food_101": {
+    "name": "Food-101 Dataset",
+    "organization": "ETH Zurich Computer Vision Lab",
+    "url": "https://data.vision.ee.ethz.ch/cvl/food-101.tar.gz",
+    "archive_size": "4.9 GB",
+    "total_images": 101000,
+    "classes": 101,
+    "license": "Creative Commons Attribution 4.0 (Academic Research Only)",
+    "provides_nutrition_labels": false,
+    "description": "Widely used benchmark for 101 food category classifications."
+  },
+  "nutrition_5k": {
+    "name": "Nutrition5k Dataset",
+    "organization": "Google Research",
+    "repository": "https://github.com/google-research-datasets/Nutrition5k",
+    "dish_count": 5000,
+    "modalities": [
+      "Overhead RGB",
+      "Side RGB",
+      "Depth Sensors",
+      "Ingredient Decomposition"
+    ],
+    "license": "Apache 2.0 / Creative Commons",
+    "provides_nutrition_labels": true,
+    "description": "Direct scale measurements of food weight, calories, and macronutrients."
+  },
+  "indian_food_corpus": {
+    "name": "Indian Cuisine Image Corpus",
+    "classes": [
+      "plain_white_rice",
+      "fried_rice",
+      "ghee_rice",
+      "brown_rice",
+      "chapati",
+      "butter_roti",
+      "plain_paratha",
+      "idli",
+      "plain_dosa",
+      "masala_dosa",
+      "sambar",
+      "dal_tadka",
+      "raw_paneer",
+      "paneer_butter_masala",
+      "palak_paneer",
+      "grilled_chicken_breast",
+      "butter_chicken",
+      "boiled_egg",
+      "egg_white",
+      "egg_omelette",
+      "grilled_salmon",
+      "steamed_vegetables",
+      "oatmeal",
+      "curd_yogurt",
+      "whole_milk",
+      "whole_wheat_bread",
+      "boiled_pasta",
+      "raw_almonds",
+      "banana",
+      "apple"
+    ],
+    "license": "Open Dataset for Fitness and Nutrition AI",
+    "target_images": 50000
+  },
+  "fitness_action_corpus": {
+    "name": "GETFIT Exercise Pose & Action Corpus",
+    "exercises": [
+      "pushups",
+      "squats",
+      "bench_press",
+      "deadlift",
+      "pullups",
+      "shoulder_press",
+      "bicep_curls",
+      "tricep_extensions",
+      "lunges",
+      "planks",
+      "running",
+      "walking"
+    ],
+    "muscle_groups": [
+      "chest",
+      "back",
+      "shoulders",
+      "biceps",
+      "triceps",
+      "legs",
+      "abs"
+    ],
+    "license": "Open Academic & Fitness Research Commons",
+    "target_images": 50000
+  }
+}

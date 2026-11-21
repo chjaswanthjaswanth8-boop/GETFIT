@@ -1,0 +1,22 @@
+{
+  "model_name": "getfit_nutrition_v2",
+  "architecture": "CalibratedDensity_IFCT_NutritionEstimator_v2",
+  "reference_database_version": "getfit_nutrition_v1.0",
+  "num_foods_modeled": 30,
+  "test_metrics": {
+    "calories_mae_kcal": 7.08,
+    "calories_rmse_kcal": 9.47,
+    "protein_mae_g": 0.34,
+    "protein_rmse_g": 0.59,
+    "carbs_mae_g": 0.78,
+    "carbs_rmse_g": 1.19,
+    "fat_mae_g": 0.29,
+    "fat_rmse_g": 0.48,
+    "fiber_mae_g": 0.1,
+    "fiber_rmse_g": 0.15,
+    "mass_mae_g": 4.62,
+    "mass_rmse_g": 5.96
+  },
+  "timestamp": "2026-11-20T22:18:57Z",
+  "training_samples_calibrated": 3000
+}

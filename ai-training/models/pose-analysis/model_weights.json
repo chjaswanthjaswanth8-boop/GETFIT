@@ -1,0 +1,58 @@
+{
+  "model_name": "getfit_pose_v2",
+  "architecture": "KinematicGeometric_JointAnalyzer_v2",
+  "supported_exercises": [
+    "squats",
+    "deadlift",
+    "bench_press",
+    "pushups",
+    "planks",
+    "lunges"
+  ],
+  "validation_accuracy": 0.6,
+  "calibration_date": "2026-11-20T22:19:00Z",
+  "rules": {
+    "squats": {
+      "primary_vertex": "knee",
+      "range": [
+        80.0,
+        100.0
+      ]
+    },
+    "deadlift": {
+      "primary_vertex": "hip",
+      "range": [
+        165.0,
+        180.0
+      ]
+    },
+    "bench_press": {
+      "primary_vertex": "elbow",
+      "range": [
+        85.0,
+        95.0
+      ]
+    },
+    "pushups": {
+      "primary_vertex": "elbow",
+      "range": [
+        85.0,
+        95.0
+      ]
+    },
+    "planks": {
+      "primary_vertex": "hip",
+      "range": [
+        170.0,
+        180.0
+      ]
+    },
+    "lunges": {
+      "primary_vertex": "knee",
+      "range": [
+        85.0,
+        95.0
+      ]
+    }
+  }
+}

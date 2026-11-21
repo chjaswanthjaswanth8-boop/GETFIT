@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+*/node_modules/
+package-lock.json
+
+# Environment variables & local secrets
+.env
+*.env
+.env.local
+.env.*.local
+
+# Build artifacts
+dist/
+build/
+*.tsbuildinfo
+
+# SQLite Database and User Uploads
+server/data/*.db
+server/data/*.sqlite
+server/data/*.sqlite3
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Python cache & virtual environments
+__pycache__/
+*/__pycache__/
+*/*/__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# System files & temporary logs
+*.log
+logs/
+.DS_Store
+Thumbs.db
+
+# Large synthetic raw dataset caches (retaining manifests, scripts, reports, and models)
+ai-training/datasets/food/raw/
+ai-training/datasets/food/processed/
+ai-training/datasets/fitness/raw/
+ai-training/datasets/fitness/processed/

@@ -1,0 +1,27 @@
+{
+  "name": "getfit-platform",
+  "version": "1.0.0",
+  "description": "GETFIT – AI Personal Fitness Monitoring Platform",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "server:build": "cd server && npm run build",
+    "server:start": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "client:build": "cd client && npm run build",
+    "build": "npm run server:build && npm run client:build",
+    "cap:sync": "cd client && npx cap sync",
+    "cap:open:android": "cd client && npx cap open android"
+  },
+  "keywords": [
+    "fitness",
+    "ai",
+    "pwa",
+    "nutrition",
+    "workouts",
+    "step-counter",
+    "health"
+  ],
+  "author": "GETFIT Team",
+  "license": "MIT"
+}
+

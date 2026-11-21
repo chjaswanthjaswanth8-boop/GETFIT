@@ -1,0 +1,30 @@
+{
+  "report_generated_at": "2026-11-20T15:40:00Z",
+  "pipeline_version": "getfit_curator_v1.0",
+  "split_ratio": "80/10/10 (Train/Validation/Test)",
+  "food_dataset": {
+    "dataset": "food_recognition",
+    "scanned": 1500,
+    "valid": 969,
+    "corrupted": 0,
+    "duplicates_removed": 531,
+    "train": 765,
+    "val": 84,
+    "test": 120,
+    "categories": 30
+  },
+  "fitness_dataset": {
+    "dataset": "exercise_fitness",
+    "scanned": 600,
+    "valid": 433,
+    "corrupted": 0,
+    "duplicates_removed": 167,
+    "train": 341,
+    "val": 38,
+    "test": 54,
+    "categories": 12
+  },
+  "grand_total_valid_images": 1402,
+  "duplicates_purged": 698,
+  "corrupted_images_purged": 0
+}

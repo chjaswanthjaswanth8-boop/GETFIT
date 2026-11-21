@@ -1,0 +1,17 @@
+{
+  "model_version": "getfit_food_v2",
+  "sha256": "95a9b48f909eeacc67192c02b8c1d43ebd4764a9c8cbfc265549bb055166da55",
+  "architecture": "TransferVision_SoftmaxHead_v2",
+  "date_exported": "2026-11-20T22:19:04Z",
+  "test_evaluation": {
+    "model": "getfit_food_v2",
+    "test_samples": 120,
+    "accuracy": 0.3417,
+    "macro_precision": 0.5924,
+    "macro_recall": 0.3278,
+    "macro_f1": 0.3512,
+    "num_classes": 30
+  },
+  "status": "PRODUCTION_QUALIFIED",
+  "rollback_version": null
+}

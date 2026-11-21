@@ -1,0 +1,3495 @@
+{
+  "dataset_name": "exercise_fitness",
+  "total_images": 433,
+  "splits": {
+    "train_count": 341,
+    "val_count": 38,
+    "test_count": 54
+  },
+  "class_distribution": {
+    "bench_press": 43,
+    "bicep_curls": 46,
+    "deadlift": 43,
+    "lunges": 35,
+    "planks": 45,
+    "pullups": 25,
+    "pushups": 32,
+    "running": 23,
+    "shoulder_press": 46,
+    "squats": 36,
+    "tricep_extensions": 42,
+    "walking": 17
+  },
+  "records": {
+    "train": [
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_010.jpg",
+        "filename": "bench_press_010.jpg",
+        "category": "bench_press",
+        "md5": "5e774eb7cfad22b534a344f6d376bc3f",
+        "dhash": "304c4c0c0c4c541a",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_010.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_004.jpg",
+        "filename": "bench_press_004.jpg",
+        "category": "bench_press",
+        "md5": "9577e6b1574cb7323245e2fe25bc2b6d",
+        "dhash": "3048484d484c541a",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_004.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_011.jpg",
+        "filename": "bench_press_011.jpg",
+        "category": "bench_press",
+        "md5": "dd3c6939f4859fd711acead3dd01181a",
+        "dhash": "344a4a4c4a4c5c38",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_011.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_029.jpg",
+        "filename": "bench_press_029.jpg",
+        "category": "bench_press",
+        "md5": "137bd8a776ecd5aab2e744af2c8b3d87",
+        "dhash": "344a4a4848488c18",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_029.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_044.jpg",
+        "filename": "bench_press_044.jpg",
+        "category": "bench_press",
+        "md5": "7bb5f9bb221eb79c52282c6501dcf594",
+        "dhash": "122d2d0e0e2cc618",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_044.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_021.jpg",
+        "filename": "bench_press_021.jpg",
+        "category": "bench_press",
+        "md5": "c1572c94b111c7bf07e2ce469b16d1a2",
+        "dhash": "344a4a8c0c488c30",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_021.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_050.jpg",
+        "filename": "bench_press_050.jpg",
+        "category": "bench_press",
+        "md5": "f97980828203565302fdf29041d855cf",
+        "dhash": "122c2d0e0c2dc618",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_050.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_028.jpg",
+        "filename": "bench_press_028.jpg",
+        "category": "bench_press",
+        "md5": "1f98bffc337f6614d5758661eddd6ea9",
+        "dhash": "30484a0c0e4c541a",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_028.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_005.jpg",
+        "filename": "bench_press_005.jpg",
+        "category": "bench_press",
+        "md5": "b60492cd3be1a8356e38da01436e245f",
+        "dhash": "122c2d0e2c4d4418",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_005.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_038.jpg",
+        "filename": "bench_press_038.jpg",
+        "category": "bench_press",
+        "md5": "055f06bb9f809d513e28e2c55486de10",
+        "dhash": "34484a8c4a4c5c1a",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_038.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_025.jpg",
+        "filename": "bench_press_025.jpg",
+        "category": "bench_press",
+        "md5": "7ee02e4e89df388ac8e49de3030bd18b",
+        "dhash": "344a4a8c0a488c38",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_025.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_012.jpg",
+        "filename": "bench_press_012.jpg",
+        "category": "bench_press",
+        "md5": "b20e1460b21897750e52b28a3874bebf",
+        "dhash": "245a5a9c18588c38",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_012.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_033.jpg",
+        "filename": "bench_press_033.jpg",
+        "category": "bench_press",
+        "md5": "45be995ce0d3a76a42c546addc131985",
+        "dhash": "1a25254626248e18",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_033.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_024.jpg",
+        "filename": "bench_press_024.jpg",
+        "category": "bench_press",
+        "md5": "d383a5ee7a3bdf5c371a34dcf19635bd",
+        "dhash": "122c2d4e2c2dc618",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_024.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_014.jpg",
+        "filename": "bench_press_014.jpg",
+        "category": "bench_press",
+        "md5": "774fdda3e2a7cc1e31ecb1cf89f0f01d",
+        "dhash": "122d2d4e2d2cc618",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_014.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_027.jpg",
+        "filename": "bench_press_027.jpg",
+        "category": "bench_press",
+        "md5": "a28cb7150cd25a21f5739d5afd86a024",
+        "dhash": "122c2d0c2c2d4618",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_027.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_041.jpg",
+        "filename": "bench_press_041.jpg",
+        "category": "bench_press",
+        "md5": "a4a683ac5c45d3ddc666331bef327413",
+        "dhash": "100c2c0e0c4c5418",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_041.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_042.jpg",
+        "filename": "bench_press_042.jpg",
+        "category": "bench_press",
+        "md5": "14304254e24a0bc20ef3189256140be7",
+        "dhash": "30484a0c0c4c5c1a",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_042.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_037.jpg",
+        "filename": "bench_press_037.jpg",
+        "category": "bench_press",
+        "md5": "35af785111c6fc06009ed040d0eba477",
+        "dhash": "304c4c0e0c4c5418",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_037.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_015.jpg",
+        "filename": "bench_press_015.jpg",
+        "category": "bench_press",
+        "md5": "793a4ba4505c69ff35620891a4a527ab",
+        "dhash": "1a25254625248e18",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_015.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_026.jpg",
+        "filename": "bench_press_026.jpg",
+        "category": "bench_press",
+        "md5": "ec8c5dc09a793e3a4357c4bb26a31f1a",
+        "dhash": "122c2d4c2d2d4618",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_026.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_023.jpg",
+        "filename": "bench_press_023.jpg",
+        "category": "bench_press",
+        "md5": "68847615fa4fa78614fb70695bfb7e0f",
+        "dhash": "100c2c0e0e4c5418",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_023.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_031.jpg",
+        "filename": "bench_press_031.jpg",
+        "category": "bench_press",
+        "md5": "a524b448371437f63a7d5e0618b0c817",
+        "dhash": "344a4a8c4a4c5c3a",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_031.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_046.jpg",
+        "filename": "bench_press_046.jpg",
+        "category": "bench_press",
+        "md5": "3d934d603f2e7d4fb306e9fcdd203dd7",
+        "dhash": "30484a0e0a4c5418",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_046.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_034.jpg",
+        "filename": "bench_press_034.jpg",
+        "category": "bench_press",
+        "md5": "d9913e3e04eb33f448a1bac294ec5029",
+        "dhash": "344a4a8c0c488c18",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_034.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_022.jpg",
+        "filename": "bench_press_022.jpg",
+        "category": "bench_press",
+        "md5": "986baeb000049ceb5808d99792773699",
+        "dhash": "344a4a4c4a489c18",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_022.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_018.jpg",
+        "filename": "bench_press_018.jpg",
+        "category": "bench_press",
+        "md5": "f92512e8db8d0f7da48df691e3aa7cf4",
+        "dhash": "245a5a1c58588c58",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_018.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_049.jpg",
+        "filename": "bench_press_049.jpg",
+        "category": "bench_press",
+        "md5": "bc960e6f0b1f236cdd4a54918226bab5",
+        "dhash": "1a25250625244e18",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_049.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_040.jpg",
+        "filename": "bench_press_040.jpg",
+        "category": "bench_press",
+        "md5": "9c1e26b35e1ebf7ee07cdb0b302b5b24",
+        "dhash": "100c4c4d2c4c541a",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_040.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_035.jpg",
+        "filename": "bench_press_035.jpg",
+        "category": "bench_press",
+        "md5": "83cc0b2358e38dbbf0f3b73b839dd4d8",
+        "dhash": "100c4c4d284c541a",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_035.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_001.jpg",
+        "filename": "bench_press_001.jpg",
+        "category": "bench_press",
+        "md5": "2ac024bece656c319aacb813eccb9f5b",
+        "dhash": "100c2c4c4d4c443a",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_001.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_003.jpg",
+        "filename": "bench_press_003.jpg",
+        "category": "bench_press",
+        "md5": "51e9ea29a0c88eaa0c98c28e03fc73b2",
+        "dhash": "30484a4c4c4c5418",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_003.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_030.jpg",
+        "filename": "bench_press_030.jpg",
+        "category": "bench_press",
+        "md5": "6f0db876c7af9d99650505305df0aed6",
+        "dhash": "100c2c0e0e4c4418",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_030.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_006.jpg",
+        "filename": "bench_press_006.jpg",
+        "category": "bench_press",
+        "md5": "83b78927694bb6e383b2bead4997e20e",
+        "dhash": "1225254625248618",
+        "split_path": "datasets\\fitness\\processed\\train\\bench_press\\bench_press_006.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_017.jpg",
+        "filename": "bicep_curls_017.jpg",
+        "category": "bicep_curls",
+        "md5": "c9708558e54d9e679aa200cde3f9172f",
+        "dhash": "245a5a98585a8c30",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_017.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_001.jpg",
+        "filename": "bicep_curls_001.jpg",
+        "category": "bicep_curls",
+        "md5": "51a286f9418ff4f734c5c9ff6e3b234a",
+        "dhash": "122c2d0e0c2dc630",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_001.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_015.jpg",
+        "filename": "bicep_curls_015.jpg",
+        "category": "bicep_curls",
+        "md5": "1499d62096317f6603b2e6083ac57b37",
+        "dhash": "102c2c0e2c4c4430",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_015.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_044.jpg",
+        "filename": "bicep_curls_044.jpg",
+        "category": "bicep_curls",
+        "md5": "04f30ebd39d65e52867620acaa14652f",
+        "dhash": "122d2d4e2d2cc638",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_044.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_043.jpg",
+        "filename": "bicep_curls_043.jpg",
+        "category": "bicep_curls",
+        "md5": "7bd68f424a01e606beb397d980ae7ecb",
+        "dhash": "122c2d4c2d2dc610",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_043.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_030.jpg",
+        "filename": "bicep_curls_030.jpg",
+        "category": "bicep_curls",
+        "md5": "30b377ce107626ec45164d72a4e1e5a5",
+        "dhash": "24585a9c5a588c70",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_030.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_029.jpg",
+        "filename": "bicep_curls_029.jpg",
+        "category": "bicep_curls",
+        "md5": "7ad9604b6b17cbb5eecd979b5ead012d",
+        "dhash": "34484a4c4a481c30",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_029.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_036.jpg",
+        "filename": "bicep_curls_036.jpg",
+        "category": "bicep_curls",
+        "md5": "6b7436747573880f89c9560ed47b17be",
+        "dhash": "245a5a1c1c5a8c70",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_036.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_028.jpg",
+        "filename": "bicep_curls_028.jpg",
+        "category": "bicep_curls",
+        "md5": "a5b9edc3f2caa2f820c048dafab2e874",
+        "dhash": "24585a985a5a8c50",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_028.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_033.jpg",
+        "filename": "bicep_curls_033.jpg",
+        "category": "bicep_curls",
+        "md5": "3f5befe952c0462cb9706e1154e42e3e",
+        "dhash": "30484a4c4c4c5430",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_033.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_049.jpg",
+        "filename": "bicep_curls_049.jpg",
+        "category": "bicep_curls",
+        "md5": "3d3a263ae9d92e586d344c6294716f73",
+        "dhash": "122d2d0e0c2cc610",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_049.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_023.jpg",
+        "filename": "bicep_curls_023.jpg",
+        "category": "bicep_curls",
+        "md5": "7c18c442d07f1f31212c73716eedc311",
+        "dhash": "34484a8c4a4c5c30",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_023.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_046.jpg",
+        "filename": "bicep_curls_046.jpg",
+        "category": "bicep_curls",
+        "md5": "7fb6fabe71972b69f059c3d494172ffd",
+        "dhash": "344a4a4848488c30",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_046.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_034.jpg",
+        "filename": "bicep_curls_034.jpg",
+        "category": "bicep_curls",
+        "md5": "f0c522be6051442e6edb54ba10e29906",
+        "dhash": "344a4a8c48489c30",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_034.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_012.jpg",
+        "filename": "bicep_curls_012.jpg",
+        "category": "bicep_curls",
+        "md5": "57248311eb4abcc08581204393607e4d",
+        "dhash": "344a4a8c0a488c70",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_012.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_008.jpg",
+        "filename": "bicep_curls_008.jpg",
+        "category": "bicep_curls",
+        "md5": "4e7f756fe0821341e4bfcf6c4aa1d5b4",
+        "dhash": "1a25254624248618",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_008.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_019.jpg",
+        "filename": "bicep_curls_019.jpg",
+        "category": "bicep_curls",
+        "md5": "2a1f108de257a533af1f48c9d7727dc4",
+        "dhash": "102c2c0e0c4d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_019.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_022.jpg",
+        "filename": "bicep_curls_022.jpg",
+        "category": "bicep_curls",
+        "md5": "172580c293d571015fb85ead874a25d1",
+        "dhash": "30484a4c484c5430",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_022.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_039.jpg",
+        "filename": "bicep_curls_039.jpg",
+        "category": "bicep_curls",
+        "md5": "6ca10742bcf3d4d69c06c80f399bb076",
+        "dhash": "1a25252625248e10",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_039.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_013.jpg",
+        "filename": "bicep_curls_013.jpg",
+        "category": "bicep_curls",
+        "md5": "a947a546df6c51d7eecc28263087d51f",
+        "dhash": "122c2d0e0c4d4432",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_013.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_016.jpg",
+        "filename": "bicep_curls_016.jpg",
+        "category": "bicep_curls",
+        "md5": "7d9901211fd8c9761faf79780f9ea3ba",
+        "dhash": "122d2d4e2d2cc630",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_016.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_010.jpg",
+        "filename": "bicep_curls_010.jpg",
+        "category": "bicep_curls",
+        "md5": "54d72f69d3eb81024901bff732df0202",
+        "dhash": "122d2d0e0c2dc630",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_010.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_035.jpg",
+        "filename": "bicep_curls_035.jpg",
+        "category": "bicep_curls",
+        "md5": "701012aaeda577d7de4bf9f3c1fe8fdd",
+        "dhash": "1a25254625248610",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_035.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_005.jpg",
+        "filename": "bicep_curls_005.jpg",
+        "category": "bicep_curls",
+        "md5": "e6bd93d77edca3f931317fbc7c863f6b",
+        "dhash": "1225254625248610",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_005.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_031.jpg",
+        "filename": "bicep_curls_031.jpg",
+        "category": "bicep_curls",
+        "md5": "585eaed3463960fac742016b18dc6367",
+        "dhash": "344a4a8c4a4c9c30",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_031.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_045.jpg",
+        "filename": "bicep_curls_045.jpg",
+        "category": "bicep_curls",
+        "md5": "babddf27a34ef1efbd9203c443810095",
+        "dhash": "100c4c4d0c4c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_045.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_011.jpg",
+        "filename": "bicep_curls_011.jpg",
+        "category": "bicep_curls",
+        "md5": "da48bd4827512e5745bed5bfb1154623",
+        "dhash": "244a4a8c4a488c70",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_011.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_040.jpg",
+        "filename": "bicep_curls_040.jpg",
+        "category": "bicep_curls",
+        "md5": "0186517c2188026c354b59e3d84c7328",
+        "dhash": "304c4c0e0e4c5438",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_040.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_048.jpg",
+        "filename": "bicep_curls_048.jpg",
+        "category": "bicep_curls",
+        "md5": "b2e11766e33c111efcc0f8b7b5b66b0e",
+        "dhash": "344a4a8c4a489c38",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_048.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_024.jpg",
+        "filename": "bicep_curls_024.jpg",
+        "category": "bicep_curls",
+        "md5": "e71b9416924d33cbcab102073e50f65f",
+        "dhash": "34484a8c0a4c5c38",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_024.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_003.jpg",
+        "filename": "bicep_curls_003.jpg",
+        "category": "bicep_curls",
+        "md5": "43b4694aa79ead273d37a0a9f99d9991",
+        "dhash": "122c2d0e2c4d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_003.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_006.jpg",
+        "filename": "bicep_curls_006.jpg",
+        "category": "bicep_curls",
+        "md5": "e0272fba2b516a6055dd8afa23ad9631",
+        "dhash": "122d2d4e2c2dc610",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_006.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_014.jpg",
+        "filename": "bicep_curls_014.jpg",
+        "category": "bicep_curls",
+        "md5": "684866fc74ea256462af64e312fe634a",
+        "dhash": "344a4a8c0c489c70",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_014.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_026.jpg",
+        "filename": "bicep_curls_026.jpg",
+        "category": "bicep_curls",
+        "md5": "2a183d60b5f83aba21e37ce286a7fb1e",
+        "dhash": "34484a4c484c5c30",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_026.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_020.jpg",
+        "filename": "bicep_curls_020.jpg",
+        "category": "bicep_curls",
+        "md5": "51eb3de02b4703b9c6e571aa57258429",
+        "dhash": "245a5a1c185a8c70",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_020.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_038.jpg",
+        "filename": "bicep_curls_038.jpg",
+        "category": "bicep_curls",
+        "md5": "b534f6daa5504294489c3d49032c3877",
+        "dhash": "30484a0c0e4c543a",
+        "split_path": "datasets\\fitness\\processed\\train\\bicep_curls\\bicep_curls_038.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_026.jpg",
+        "filename": "deadlift_026.jpg",
+        "category": "deadlift",
+        "md5": "90fe77128601c321f1cb344cd4128fd4",
+        "dhash": "245a4a8c484a8c30",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_026.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_023.jpg",
+        "filename": "deadlift_023.jpg",
+        "category": "deadlift",
+        "md5": "a2e21a07db05ef93b706d8cf0c355bf0",
+        "dhash": "1225250606248630",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_023.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_011.jpg",
+        "filename": "deadlift_011.jpg",
+        "category": "deadlift",
+        "md5": "61c27f173605b6b967fb66e432983374",
+        "dhash": "344a4a0c4a489c70",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_011.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_012.jpg",
+        "filename": "deadlift_012.jpg",
+        "category": "deadlift",
+        "md5": "57a6ca61134c7fa28a9aa912d5f48667",
+        "dhash": "344a4a8c4a489c70",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_012.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_049.jpg",
+        "filename": "deadlift_049.jpg",
+        "category": "deadlift",
+        "md5": "559645e4a2d289e81aeddaa2133d66e3",
+        "dhash": "244a4a0c48488c30",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_049.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_007.jpg",
+        "filename": "deadlift_007.jpg",
+        "category": "deadlift",
+        "md5": "a79a696f7baf8d975e2ec44306407f05",
+        "dhash": "122c2d0e0c2d4632",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_007.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_008.jpg",
+        "filename": "deadlift_008.jpg",
+        "category": "deadlift",
+        "md5": "2a8bb73e2e0d8f9de7749f5ff23074e9",
+        "dhash": "244a4a8c08488c30",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_008.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_021.jpg",
+        "filename": "deadlift_021.jpg",
+        "category": "deadlift",
+        "md5": "c4c2963e86626a3320b4a0454d16da8d",
+        "dhash": "100c2c0e0c4c4430",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_021.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_029.jpg",
+        "filename": "deadlift_029.jpg",
+        "category": "deadlift",
+        "md5": "78ea4a2181a806102f561f254e1bc4a7",
+        "dhash": "344a4a8c4a489c30",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_029.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_018.jpg",
+        "filename": "deadlift_018.jpg",
+        "category": "deadlift",
+        "md5": "26e6a0d232b861bed22af08aa434843c",
+        "dhash": "3048484d484c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_018.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_001.jpg",
+        "filename": "deadlift_001.jpg",
+        "category": "deadlift",
+        "md5": "8b187fb759d3469b60771f39cb9e9ac1",
+        "dhash": "1a25254625248630",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_001.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_003.jpg",
+        "filename": "deadlift_003.jpg",
+        "category": "deadlift",
+        "md5": "83b8050c4e99bb5951f1cb9aa640922d",
+        "dhash": "304c4c0c0c4c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_003.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_017.jpg",
+        "filename": "deadlift_017.jpg",
+        "category": "deadlift",
+        "md5": "757059cece4c3e6542066a488a236652",
+        "dhash": "1a25250624248670",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_017.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_034.jpg",
+        "filename": "deadlift_034.jpg",
+        "category": "deadlift",
+        "md5": "30cdef027e7c7033d616ea0ef0322bb4",
+        "dhash": "1a25254625248e30",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_034.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_047.jpg",
+        "filename": "deadlift_047.jpg",
+        "category": "deadlift",
+        "md5": "59c0ce04396e4a598c96019afa398bd3",
+        "dhash": "3048484d4d4c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_047.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_025.jpg",
+        "filename": "deadlift_025.jpg",
+        "category": "deadlift",
+        "md5": "469e32f4d1df505977e236dda7a6d4b2",
+        "dhash": "122d2d4e2d2c8630",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_025.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_013.jpg",
+        "filename": "deadlift_013.jpg",
+        "category": "deadlift",
+        "md5": "95bdbf406ef059fa998cff266842c07d",
+        "dhash": "100c2c0e0c4d4432",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_013.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_035.jpg",
+        "filename": "deadlift_035.jpg",
+        "category": "deadlift",
+        "md5": "65fcb81f6ab45955712772dd38711cf2",
+        "dhash": "244a4a8c4a488c30",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_035.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_037.jpg",
+        "filename": "deadlift_037.jpg",
+        "category": "deadlift",
+        "md5": "d501f6ea200c360f412ae7a6e12117cf",
+        "dhash": "102c2d0e2c4d4432",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_037.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_020.jpg",
+        "filename": "deadlift_020.jpg",
+        "category": "deadlift",
+        "md5": "32ac82eae18b47bbccca256cb113b20a",
+        "dhash": "30484a0c0e4c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_020.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_045.jpg",
+        "filename": "deadlift_045.jpg",
+        "category": "deadlift",
+        "md5": "fb8c00dcd850eb072acf1a45d44b5ea3",
+        "dhash": "122c2d4e2d2dc630",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_045.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_024.jpg",
+        "filename": "deadlift_024.jpg",
+        "category": "deadlift",
+        "md5": "8e8d476d6dccb42eb3982d43e93b4d74",
+        "dhash": "100c2c4d2c4d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_024.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_044.jpg",
+        "filename": "deadlift_044.jpg",
+        "category": "deadlift",
+        "md5": "84c72bfad8181457bc1d243bb88b7ce2",
+        "dhash": "100c0c4e2c4c4432",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_044.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_009.jpg",
+        "filename": "deadlift_009.jpg",
+        "category": "deadlift",
+        "md5": "07a7b0d8837a581f456b05d131d0147b",
+        "dhash": "122c2d4c2d2dc630",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_009.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_028.jpg",
+        "filename": "deadlift_028.jpg",
+        "category": "deadlift",
+        "md5": "bb7ab03962152fae456cddf03e8aad2d",
+        "dhash": "244a4a8c0c488c30",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_028.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_010.jpg",
+        "filename": "deadlift_010.jpg",
+        "category": "deadlift",
+        "md5": "3b5e5f262ae2e9b2122358b052a6f222",
+        "dhash": "102c2d4c2c4d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_010.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_041.jpg",
+        "filename": "deadlift_041.jpg",
+        "category": "deadlift",
+        "md5": "471f77f5d63f55cbd8daec60d557cf8a",
+        "dhash": "34484a4c4a4c1c30",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_041.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_048.jpg",
+        "filename": "deadlift_048.jpg",
+        "category": "deadlift",
+        "md5": "4fc575736c8dad1eab46c32810dd9427",
+        "dhash": "344a4a0c48489c30",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_048.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_038.jpg",
+        "filename": "deadlift_038.jpg",
+        "category": "deadlift",
+        "md5": "73374cdf0cb6cd79a00450a202eb82e3",
+        "dhash": "344a4a8c4a4c1c30",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_038.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_030.jpg",
+        "filename": "deadlift_030.jpg",
+        "category": "deadlift",
+        "md5": "8d7b7132d03f8d3f8ad33ea97ebd036e",
+        "dhash": "244a4a1c4a488c30",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_030.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_014.jpg",
+        "filename": "deadlift_014.jpg",
+        "category": "deadlift",
+        "md5": "66cecfd65d1787f371ff3d375ca8a4cc",
+        "dhash": "122c2d4c2d2d8670",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_014.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_036.jpg",
+        "filename": "deadlift_036.jpg",
+        "category": "deadlift",
+        "md5": "b5972552a20582656630f830d4565877",
+        "dhash": "102c2c4e2c4d4432",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_036.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_040.jpg",
+        "filename": "deadlift_040.jpg",
+        "category": "deadlift",
+        "md5": "dd2a68598b32833dd9cbf0c1c82e4f20",
+        "dhash": "344a4a0c4a489c30",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_040.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_046.jpg",
+        "filename": "deadlift_046.jpg",
+        "category": "deadlift",
+        "md5": "9e7611492d0aeff50f6cd6bec451935e",
+        "dhash": "34484a4848489c30",
+        "split_path": "datasets\\fitness\\processed\\train\\deadlift\\deadlift_046.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_011.jpg",
+        "filename": "lunges_011.jpg",
+        "category": "lunges",
+        "md5": "e85c7151c729d23c83fd14cf777ac536",
+        "dhash": "304c4c0c084c5472",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_011.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_050.jpg",
+        "filename": "lunges_050.jpg",
+        "category": "lunges",
+        "md5": "12a92b18d2fce6fb05fa70a2c278682b",
+        "dhash": "244a5a9c48488c30",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_050.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_027.jpg",
+        "filename": "lunges_027.jpg",
+        "category": "lunges",
+        "md5": "90247f0951bd101822e0b10afd13e3de",
+        "dhash": "102c2d4c4c0d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_027.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_048.jpg",
+        "filename": "lunges_048.jpg",
+        "category": "lunges",
+        "md5": "4c34b87bd82d51f9c27660fa97242cda",
+        "dhash": "100c2c0e2c4c4430",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_048.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_008.jpg",
+        "filename": "lunges_008.jpg",
+        "category": "lunges",
+        "md5": "4f68f054ea3e0fe9b5dd9a1874f42565",
+        "dhash": "102c2c0e2c4d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_008.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_028.jpg",
+        "filename": "lunges_028.jpg",
+        "category": "lunges",
+        "md5": "e83d2492c374deffd6010f27db57c559",
+        "dhash": "1225254605248630",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_028.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_031.jpg",
+        "filename": "lunges_031.jpg",
+        "category": "lunges",
+        "md5": "7ee4208cbf2430b68ee86451dbde607d",
+        "dhash": "100c0c0e2c4c4432",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_031.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_039.jpg",
+        "filename": "lunges_039.jpg",
+        "category": "lunges",
+        "md5": "d3fd07343cb7dacb33d6d9fc0e26b9e4",
+        "dhash": "30484a4d4d4c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_039.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_016.jpg",
+        "filename": "lunges_016.jpg",
+        "category": "lunges",
+        "md5": "9f7ad5b10e41bd13111a9494383e5916",
+        "dhash": "122c2d4c2c2dc630",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_016.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_005.jpg",
+        "filename": "lunges_005.jpg",
+        "category": "lunges",
+        "md5": "532aa9186e1990b063d85d741e28db47",
+        "dhash": "100c2c4d0c4d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_005.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_002.jpg",
+        "filename": "lunges_002.jpg",
+        "category": "lunges",
+        "md5": "83a27d50d5bd195ecc7501f7d19967c6",
+        "dhash": "102c2c4d2c4d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_002.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_036.jpg",
+        "filename": "lunges_036.jpg",
+        "category": "lunges",
+        "md5": "36c08904235804e68c90bdeb39a965c2",
+        "dhash": "122c2d0e0e4d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_036.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_003.jpg",
+        "filename": "lunges_003.jpg",
+        "category": "lunges",
+        "md5": "89e1cb2783d5aab73765bab6f77f2e04",
+        "dhash": "1a25252624248e30",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_003.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_017.jpg",
+        "filename": "lunges_017.jpg",
+        "category": "lunges",
+        "md5": "3fc8ba1e8c2a8a41eec86bdd66ae86a5",
+        "dhash": "34484a4c48489c60",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_017.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_021.jpg",
+        "filename": "lunges_021.jpg",
+        "category": "lunges",
+        "md5": "a5803275985b67ed509bba1d320bed22",
+        "dhash": "100c484d4c4c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_021.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_035.jpg",
+        "filename": "lunges_035.jpg",
+        "category": "lunges",
+        "md5": "6541e01d3f29867af1de3abdb1d3bbab",
+        "dhash": "1225254624258630",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_035.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_046.jpg",
+        "filename": "lunges_046.jpg",
+        "category": "lunges",
+        "md5": "d90b9ca9f1865cdf704a723382ad120e",
+        "dhash": "100c4c0e0c4c5430",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_046.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_019.jpg",
+        "filename": "lunges_019.jpg",
+        "category": "lunges",
+        "md5": "37586d6be6fd654eaeb04aef53b8a660",
+        "dhash": "1a25252624248630",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_019.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_006.jpg",
+        "filename": "lunges_006.jpg",
+        "category": "lunges",
+        "md5": "8c1ab69f8c417e1504b4ba6791195531",
+        "dhash": "3048480e0e4c5430",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_006.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_018.jpg",
+        "filename": "lunges_018.jpg",
+        "category": "lunges",
+        "md5": "4c832bdc66da55cdcfaaad83caf1f604",
+        "dhash": "1a25252625248e30",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_018.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_014.jpg",
+        "filename": "lunges_014.jpg",
+        "category": "lunges",
+        "md5": "46b0a9bc4f76e0937e1e4f728135244c",
+        "dhash": "1225254625248630",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_014.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_040.jpg",
+        "filename": "lunges_040.jpg",
+        "category": "lunges",
+        "md5": "1659c50a4f5ebb44160a8450b27b9ffb",
+        "dhash": "3048480c084c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_040.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_015.jpg",
+        "filename": "lunges_015.jpg",
+        "category": "lunges",
+        "md5": "89374573d12c01fa3fb3845f2d459aee",
+        "dhash": "122c2d0e0e2dc630",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_015.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_029.jpg",
+        "filename": "lunges_029.jpg",
+        "category": "lunges",
+        "md5": "aad4a64138daa1b3749513bd33739041",
+        "dhash": "34484a4c4a489c30",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_029.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_012.jpg",
+        "filename": "lunges_012.jpg",
+        "category": "lunges",
+        "md5": "a72bc0d8a8134b120bca8a07a56fe144",
+        "dhash": "245a5a9c58588c70",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_012.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_033.jpg",
+        "filename": "lunges_033.jpg",
+        "category": "lunges",
+        "md5": "fb7c627c1825385e684cb8e71db6ec58",
+        "dhash": "30484a8c0e4c5c30",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_033.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_026.jpg",
+        "filename": "lunges_026.jpg",
+        "category": "lunges",
+        "md5": "f7b6297cca1c156d2b6eecb5b56c850a",
+        "dhash": "3048480c4a4c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_026.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_045.jpg",
+        "filename": "lunges_045.jpg",
+        "category": "lunges",
+        "md5": "5882c9f7a262f3b0483c901ed8434586",
+        "dhash": "304c4c0e0c4c5430",
+        "split_path": "datasets\\fitness\\processed\\train\\lunges\\lunges_045.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_020.jpg",
+        "filename": "planks_020.jpg",
+        "category": "planks",
+        "md5": "fb6a5cb6eb4ba47191c01e56a6f8c6b7",
+        "dhash": "08122c2d0e0e8c32",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_020.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_046.jpg",
+        "filename": "planks_046.jpg",
+        "category": "planks",
+        "md5": "7a2ac75517e392a7788afe46abba00a6",
+        "dhash": "041a25254646a638",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_046.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_003.jpg",
+        "filename": "planks_003.jpg",
+        "category": "planks",
+        "md5": "6ae2e71d7eb211e9d3bde53d64f08a9e",
+        "dhash": "041a25254625a632",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_003.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_024.jpg",
+        "filename": "planks_024.jpg",
+        "category": "planks",
+        "md5": "e81389aeaa6e451d096c4fc4010ca7e8",
+        "dhash": "08245a4a8c488c30",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_024.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_022.jpg",
+        "filename": "planks_022.jpg",
+        "category": "planks",
+        "md5": "691302597db45c3867bd408c8dc2e52b",
+        "dhash": "08122c2d0e0c8c70",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_022.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_033.jpg",
+        "filename": "planks_033.jpg",
+        "category": "planks",
+        "md5": "85884d217b734e675404f9f753f7251f",
+        "dhash": "08344a4a0c8c4c34",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_033.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_001.jpg",
+        "filename": "planks_001.jpg",
+        "category": "planks",
+        "md5": "7ab16319ae1dbf7dda6d03941889f5fa",
+        "dhash": "08100c4c0e0c4c70",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_001.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_028.jpg",
+        "filename": "planks_028.jpg",
+        "category": "planks",
+        "md5": "c1060ab4752b8f1259f7dad5eaef1d54",
+        "dhash": "08122c2d0e4e8c30",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_028.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_026.jpg",
+        "filename": "planks_026.jpg",
+        "category": "planks",
+        "md5": "49157cedb659d56aa0c6c663cf7b5118",
+        "dhash": "08102c2d4c2c4c32",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_026.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_011.jpg",
+        "filename": "planks_011.jpg",
+        "category": "planks",
+        "md5": "f1b12376fdb9605438689beb1a9a8a5c",
+        "dhash": "08102c2d4c4c8c72",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_011.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_042.jpg",
+        "filename": "planks_042.jpg",
+        "category": "planks",
+        "md5": "661d1be21bbcf675b3f9d471e9927dcb",
+        "dhash": "08100c2c4d4c4c32",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_042.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_048.jpg",
+        "filename": "planks_048.jpg",
+        "category": "planks",
+        "md5": "668c9ca849bde31ab21e03379611a32c",
+        "dhash": "08122c2d4e2ccc30",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_048.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_047.jpg",
+        "filename": "planks_047.jpg",
+        "category": "planks",
+        "md5": "96a35f4c4d9c7da45d6aef24e1e57fea",
+        "dhash": "04122c2d0e2c8c72",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_047.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_027.jpg",
+        "filename": "planks_027.jpg",
+        "category": "planks",
+        "md5": "c846a724195aa1ac10345d2fc3db1b8e",
+        "dhash": "08344a4a8c4a8c70",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_027.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_031.jpg",
+        "filename": "planks_031.jpg",
+        "category": "planks",
+        "md5": "f1bd5bd4a12de45af23db553672e5119",
+        "dhash": "08344a4a4c4a4c30",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_031.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_016.jpg",
+        "filename": "planks_016.jpg",
+        "category": "planks",
+        "md5": "b6bf04ac16f45b9bd982978a6373a946",
+        "dhash": "0830484a4c4c4c30",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_016.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_012.jpg",
+        "filename": "planks_012.jpg",
+        "category": "planks",
+        "md5": "db05057a69640173e1754ca01e5fc9bd",
+        "dhash": "0830484a8c4c4c70",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_012.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_013.jpg",
+        "filename": "planks_013.jpg",
+        "category": "planks",
+        "md5": "10e1d443d5c61d16d46252ff7ecdb8c0",
+        "dhash": "0834484a484c4c74",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_013.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_010.jpg",
+        "filename": "planks_010.jpg",
+        "category": "planks",
+        "md5": "188e98e204bb3e779bfaf0b2bd91ae3a",
+        "dhash": "08122c2d0e0c8c72",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_010.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_032.jpg",
+        "filename": "planks_032.jpg",
+        "category": "planks",
+        "md5": "c74f1e17bad50bc70f04eef4c6cfedee",
+        "dhash": "08102c2d0e0c4c72",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_032.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_029.jpg",
+        "filename": "planks_029.jpg",
+        "category": "planks",
+        "md5": "c969c04bfa194acdb4d96a9edf1a8e7b",
+        "dhash": "083048484d4c4c30",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_029.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_007.jpg",
+        "filename": "planks_007.jpg",
+        "category": "planks",
+        "md5": "1ee59cf043cfcedea1ff0f303f54f27b",
+        "dhash": "10244a5a8c488c34",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_007.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_015.jpg",
+        "filename": "planks_015.jpg",
+        "category": "planks",
+        "md5": "f7b80470da9666b856da972d6b373534",
+        "dhash": "08102c2d0e2c4c72",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_015.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_044.jpg",
+        "filename": "planks_044.jpg",
+        "category": "planks",
+        "md5": "a3b6a6629cafa8b7252b6a73afb9a74c",
+        "dhash": "08122c2d4e2c8c32",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_044.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_018.jpg",
+        "filename": "planks_018.jpg",
+        "category": "planks",
+        "md5": "3548dda947a66f570ba2a2569c7f53f9",
+        "dhash": "041a25254624a678",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_018.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_036.jpg",
+        "filename": "planks_036.jpg",
+        "category": "planks",
+        "md5": "8b8cd45fc695e29772b256796e27b940",
+        "dhash": "1024585a9c589834",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_036.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_037.jpg",
+        "filename": "planks_037.jpg",
+        "category": "planks",
+        "md5": "e605c89265a4a29643025fb7e4bc9502",
+        "dhash": "041a24254624a67a",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_037.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_019.jpg",
+        "filename": "planks_019.jpg",
+        "category": "planks",
+        "md5": "6680120523e7c52dc6d551efe21e5be0",
+        "dhash": "08100c2c4d4d4c70",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_019.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_040.jpg",
+        "filename": "planks_040.jpg",
+        "category": "planks",
+        "md5": "f1324cb266c199c694dc588bcb5938ce",
+        "dhash": "083048480e4c4c30",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_040.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_023.jpg",
+        "filename": "planks_023.jpg",
+        "category": "planks",
+        "md5": "cdd6e08eb582140391637deec91fb519",
+        "dhash": "0834484a8c4c4c30",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_023.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_035.jpg",
+        "filename": "planks_035.jpg",
+        "category": "planks",
+        "md5": "14c17fcf9ce9faebb95680ce64ea0c4e",
+        "dhash": "1024585a1c1c9834",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_035.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_009.jpg",
+        "filename": "planks_009.jpg",
+        "category": "planks",
+        "md5": "dc7abb24182a807f6370bef268d7d705",
+        "dhash": "04122c2d0e2c8c30",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_009.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_005.jpg",
+        "filename": "planks_005.jpg",
+        "category": "planks",
+        "md5": "0337c27f0ce0f6f3a0a4690661392ec0",
+        "dhash": "08122c2d4c2c8c32",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_005.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_049.jpg",
+        "filename": "planks_049.jpg",
+        "category": "planks",
+        "md5": "54ba20905d6f5b7ba69b219497065b5d",
+        "dhash": "1024485a8c488c34",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_049.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_038.jpg",
+        "filename": "planks_038.jpg",
+        "category": "planks",
+        "md5": "48309f7589d1687f5ba1dacf9e8357fc",
+        "dhash": "08100c2c4c4c4c30",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_038.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_006.jpg",
+        "filename": "planks_006.jpg",
+        "category": "planks",
+        "md5": "aac8803ba4bfa7abfe39447cb877254c",
+        "dhash": "08344a4a8d4a4c30",
+        "split_path": "datasets\\fitness\\processed\\train\\planks\\planks_006.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_017.jpg",
+        "filename": "pullups_017.jpg",
+        "category": "pullups",
+        "md5": "18380d69c7af3ce5375adb596183aecc",
+        "dhash": "244a4a8c0a488c30",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_017.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_027.jpg",
+        "filename": "pullups_027.jpg",
+        "category": "pullups",
+        "md5": "197152fb8d1f851f4e569b88f4931321",
+        "dhash": "344a4a4c4a4c5c30",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_027.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_049.jpg",
+        "filename": "pullups_049.jpg",
+        "category": "pullups",
+        "md5": "190a40308969702d249b649c0f4585c4",
+        "dhash": "102c2d0e0c4d4432",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_049.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_014.jpg",
+        "filename": "pullups_014.jpg",
+        "category": "pullups",
+        "md5": "c40129f5a249db55c67cd52ebe5f984d",
+        "dhash": "245a5a1c1c588c30",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_014.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_009.jpg",
+        "filename": "pullups_009.jpg",
+        "category": "pullups",
+        "md5": "057dc8e94a3661aee691415d6f80fc48",
+        "dhash": "122d2d4e2c2cc630",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_009.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_018.jpg",
+        "filename": "pullups_018.jpg",
+        "category": "pullups",
+        "md5": "2a8d895a6269cdbc3d14ba3caa58c75d",
+        "dhash": "344a4a8c4a488c30",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_018.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_008.jpg",
+        "filename": "pullups_008.jpg",
+        "category": "pullups",
+        "md5": "8ed7f653404648ac847020a9b16cd9c9",
+        "dhash": "344a4a4c484c5c30",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_008.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_025.jpg",
+        "filename": "pullups_025.jpg",
+        "category": "pullups",
+        "md5": "e77c26085d23815503e03c8af3012dbb",
+        "dhash": "122525462524c630",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_025.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_022.jpg",
+        "filename": "pullups_022.jpg",
+        "category": "pullups",
+        "md5": "ca83e2760ac3be7216cbccf5470addec",
+        "dhash": "122c2d4e2c4dc630",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_022.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_021.jpg",
+        "filename": "pullups_021.jpg",
+        "category": "pullups",
+        "md5": "c37f3250910bec5e7f95cd05c5058713",
+        "dhash": "30484a0e0e4c5c30",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_021.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_031.jpg",
+        "filename": "pullups_031.jpg",
+        "category": "pullups",
+        "md5": "443d73aa880d36552d6808c94163b489",
+        "dhash": "102c2d0e0c4d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_031.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_026.jpg",
+        "filename": "pullups_026.jpg",
+        "category": "pullups",
+        "md5": "d46a121c01e0fa8e81517fe394732c7b",
+        "dhash": "102c2d4c2d0d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_026.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_007.jpg",
+        "filename": "pullups_007.jpg",
+        "category": "pullups",
+        "md5": "7f24bb7e05755c98adda86b73f4bc735",
+        "dhash": "102c2c0e2c4d4432",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_007.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_006.jpg",
+        "filename": "pullups_006.jpg",
+        "category": "pullups",
+        "md5": "00a0b5b4d077edb8d14ad6cb07b828fc",
+        "dhash": "34484a8c4a4c5c32",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_006.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_013.jpg",
+        "filename": "pullups_013.jpg",
+        "category": "pullups",
+        "md5": "a23536fe765992b008a36f7d5fe6f3a9",
+        "dhash": "122c2d4e2c2dc630",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_013.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_029.jpg",
+        "filename": "pullups_029.jpg",
+        "category": "pullups",
+        "md5": "7c79a98f6d8f91e5223a527acb8ddcd4",
+        "dhash": "102c2c0e0e4d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_029.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_015.jpg",
+        "filename": "pullups_015.jpg",
+        "category": "pullups",
+        "md5": "476a9d273ccbf7897557b747998d8d09",
+        "dhash": "1225254606248630",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_015.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_033.jpg",
+        "filename": "pullups_033.jpg",
+        "category": "pullups",
+        "md5": "d95b26e0402f1125c44c2bd7f464ee73",
+        "dhash": "304c4c0c084c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_033.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_040.jpg",
+        "filename": "pullups_040.jpg",
+        "category": "pullups",
+        "md5": "2a88954113400bd4b0db5ff997eb429b",
+        "dhash": "1225254606248e30",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_040.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_010.jpg",
+        "filename": "pullups_010.jpg",
+        "category": "pullups",
+        "md5": "f2922cd2c84d5b774c6f89b599d41d65",
+        "dhash": "122c2d4c2d0d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\pullups\\pullups_010.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_039.jpg",
+        "filename": "pushups_039.jpg",
+        "category": "pushups",
+        "md5": "9c7652fd2c0589f857971d10ec9dda04",
+        "dhash": "08102c2d0e0c4c30",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_039.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_007.jpg",
+        "filename": "pushups_007.jpg",
+        "category": "pushups",
+        "md5": "58997078c339668703b806fabcd939d2",
+        "dhash": "08102c2d4c4c4c32",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_007.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_006.jpg",
+        "filename": "pushups_006.jpg",
+        "category": "pushups",
+        "md5": "107b09fec24772f49779201158423583",
+        "dhash": "0412252546258630",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_006.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_001.jpg",
+        "filename": "pushups_001.jpg",
+        "category": "pushups",
+        "md5": "5c771f1294c7beafb7c488e27e590607",
+        "dhash": "0830484a8c484c30",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_001.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_026.jpg",
+        "filename": "pushups_026.jpg",
+        "category": "pushups",
+        "md5": "6d749fa93dfed90536665f8cedbb8938",
+        "dhash": "041a252546468632",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_026.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_025.jpg",
+        "filename": "pushups_025.jpg",
+        "category": "pushups",
+        "md5": "42dfcb9d6f3767a80d3ead56d69c06f0",
+        "dhash": "1024585a98589c34",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_025.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_024.jpg",
+        "filename": "pushups_024.jpg",
+        "category": "pushups",
+        "md5": "7c91b69934b8e6c28a6543d054afca75",
+        "dhash": "08102c2c4c4d4c32",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_024.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_015.jpg",
+        "filename": "pushups_015.jpg",
+        "category": "pushups",
+        "md5": "6589ffefd90e8857f71ac1b60946e4f9",
+        "dhash": "08102c2d0e2c4c32",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_015.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_047.jpg",
+        "filename": "pushups_047.jpg",
+        "category": "pushups",
+        "md5": "5a7aadf8b6abe3034a885631c18912e2",
+        "dhash": "0412242544648632",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_047.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_004.jpg",
+        "filename": "pushups_004.jpg",
+        "category": "pushups",
+        "md5": "b3e853adf286c7b435d8c18a48dd8e60",
+        "dhash": "0834484a4c484c30",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_004.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_011.jpg",
+        "filename": "pushups_011.jpg",
+        "category": "pushups",
+        "md5": "28a802b3ec9eafa15b63e407df6631fc",
+        "dhash": "0830484a4c484c30",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_011.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_012.jpg",
+        "filename": "pushups_012.jpg",
+        "category": "pushups",
+        "md5": "3f544f57a6a9279e1e0381c158e1bde0",
+        "dhash": "041225254e248630",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_012.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_036.jpg",
+        "filename": "pushups_036.jpg",
+        "category": "pushups",
+        "md5": "32911ed2745c1a4409ebf8d3144a686e",
+        "dhash": "04122d2d0e0e8432",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_036.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_033.jpg",
+        "filename": "pushups_033.jpg",
+        "category": "pushups",
+        "md5": "00b5165cb16905c3c6deffe87e7ff064",
+        "dhash": "08100c0c0e0c4c30",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_033.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_023.jpg",
+        "filename": "pushups_023.jpg",
+        "category": "pushups",
+        "md5": "9768661bf593ba0ee04c05b5ef1a1ea1",
+        "dhash": "04122c2d4e2c8c32",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_023.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_027.jpg",
+        "filename": "pushups_027.jpg",
+        "category": "pushups",
+        "md5": "2681c793c28736018a9d0d4291ef2c62",
+        "dhash": "0830484a0e0c4c30",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_027.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_017.jpg",
+        "filename": "pushups_017.jpg",
+        "category": "pushups",
+        "md5": "05d9b0aa19b37ae3926f95364668a8e4",
+        "dhash": "0824485a0c0c8c30",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_017.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_020.jpg",
+        "filename": "pushups_020.jpg",
+        "category": "pushups",
+        "md5": "99c641f1c0eac4a61b250ee57d22b187",
+        "dhash": "08344a4a8c4a8c34",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_020.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_041.jpg",
+        "filename": "pushups_041.jpg",
+        "category": "pushups",
+        "md5": "07767a2f23d9bc1884ec31360840c4da",
+        "dhash": "08100c2c0e0c4c30",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_041.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_042.jpg",
+        "filename": "pushups_042.jpg",
+        "category": "pushups",
+        "md5": "94cbec348d760e076af673e1c9e3f510",
+        "dhash": "08100c2c0e4c4c32",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_042.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_029.jpg",
+        "filename": "pushups_029.jpg",
+        "category": "pushups",
+        "md5": "01f72c19e141e0abb0e4c501a12f4517",
+        "dhash": "0824484a0c488c34",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_029.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_003.jpg",
+        "filename": "pushups_003.jpg",
+        "category": "pushups",
+        "md5": "45c59279363af0404f60e99c1099b07a",
+        "dhash": "0412242506068630",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_003.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_022.jpg",
+        "filename": "pushups_022.jpg",
+        "category": "pushups",
+        "md5": "69757d80ee73917e3a6762f9165d427b",
+        "dhash": "08102c2d0e4ecc32",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_022.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_038.jpg",
+        "filename": "pushups_038.jpg",
+        "category": "pushups",
+        "md5": "4bc91b42147c10270001e6fcff2f1b5f",
+        "dhash": "083048480c4c4c32",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_038.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_049.jpg",
+        "filename": "pushups_049.jpg",
+        "category": "pushups",
+        "md5": "5965b97368ffc30a5d27dbdc1653e30e",
+        "dhash": "08102c2d4e2c4c32",
+        "split_path": "datasets\\fitness\\processed\\train\\pushups\\pushups_049.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_035.jpg",
+        "filename": "running_035.jpg",
+        "category": "running",
+        "md5": "520f253f2ab1216c54d3f9a883a6f4a8",
+        "dhash": "122c2d4c2d2d4630",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_035.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_006.jpg",
+        "filename": "running_006.jpg",
+        "category": "running",
+        "md5": "a5c4173592f5a8a64fb3747d362da003",
+        "dhash": "304c480e0e4c5430",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_006.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_049.jpg",
+        "filename": "running_049.jpg",
+        "category": "running",
+        "md5": "94d857d32eb3d763efdba518de48b818",
+        "dhash": "122c2d4e2d4d4632",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_049.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_036.jpg",
+        "filename": "running_036.jpg",
+        "category": "running",
+        "md5": "30c2256f5b28cfe62cf28610c5fd794d",
+        "dhash": "245a5a9c5a588c30",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_036.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_016.jpg",
+        "filename": "running_016.jpg",
+        "category": "running",
+        "md5": "c0f6096fc33d6ae83ef9ef63e9ed43a5",
+        "dhash": "1225254625244630",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_016.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_017.jpg",
+        "filename": "running_017.jpg",
+        "category": "running",
+        "md5": "9aa7dd034db6b02707ed16577b14fbe1",
+        "dhash": "100c4c0e0e4c5430",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_017.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_021.jpg",
+        "filename": "running_021.jpg",
+        "category": "running",
+        "md5": "3ebed996e224f86bd7c8256772b0bace",
+        "dhash": "122c2d4e2c4d4632",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_021.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_019.jpg",
+        "filename": "running_019.jpg",
+        "category": "running",
+        "md5": "14a63209036e69897cf3e60b876b87bb",
+        "dhash": "344a4a8c0a489c30",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_019.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_020.jpg",
+        "filename": "running_020.jpg",
+        "category": "running",
+        "md5": "0003f9caea4ae79f813e79fd3b213b99",
+        "dhash": "30484a0c0e4c5c30",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_020.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_038.jpg",
+        "filename": "running_038.jpg",
+        "category": "running",
+        "md5": "8b5c1c46c43ec99ab81c23e5fc69be21",
+        "dhash": "122c2d4e2c4d4630",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_038.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_040.jpg",
+        "filename": "running_040.jpg",
+        "category": "running",
+        "md5": "a7ba8c45793d88bc08fb711572432e6e",
+        "dhash": "1a25254606248e30",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_040.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_010.jpg",
+        "filename": "running_010.jpg",
+        "category": "running",
+        "md5": "5aab9f007f142b3e7bd46d8a1304a705",
+        "dhash": "344a4a8c4a4c5c32",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_010.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_005.jpg",
+        "filename": "running_005.jpg",
+        "category": "running",
+        "md5": "dd5bf85085717a5fc1cd5c43b89df533",
+        "dhash": "344a4a8c0c481c30",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_005.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_025.jpg",
+        "filename": "running_025.jpg",
+        "category": "running",
+        "md5": "6a85727a9403faf1340b094e70af9636",
+        "dhash": "100c2c0e2c4c4432",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_025.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_045.jpg",
+        "filename": "running_045.jpg",
+        "category": "running",
+        "md5": "f390cb6b54ab205a5b7decb24ac15622",
+        "dhash": "100c4c4d084c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_045.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_022.jpg",
+        "filename": "running_022.jpg",
+        "category": "running",
+        "md5": "7801e8f4163976fa03ed46f23703fe87",
+        "dhash": "30484a0c4a4c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_022.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_007.jpg",
+        "filename": "running_007.jpg",
+        "category": "running",
+        "md5": "17fa4db1438096f8c88bf72c7bfbe4f3",
+        "dhash": "1a25254605248e30",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_007.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_011.jpg",
+        "filename": "running_011.jpg",
+        "category": "running",
+        "md5": "0b65416bb7f35fba504ec39035c25d31",
+        "dhash": "344a4a4c48488c30",
+        "split_path": "datasets\\fitness\\processed\\train\\running\\running_011.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_001.jpg",
+        "filename": "shoulder_press_001.jpg",
+        "category": "shoulder_press",
+        "md5": "b7afc1eb2c5746cbc06785c11585db52",
+        "dhash": "1a25254625248658",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_001.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_047.jpg",
+        "filename": "shoulder_press_047.jpg",
+        "category": "shoulder_press",
+        "md5": "38900c99e45d18817c99c376ccd0de43",
+        "dhash": "34484a8c4e4c5c7a",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_047.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_019.jpg",
+        "filename": "shoulder_press_019.jpg",
+        "category": "shoulder_press",
+        "md5": "3ddfd6ff0664a936e7bc7fb57b69cf4a",
+        "dhash": "100c4c0c0c4c543a",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_019.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_032.jpg",
+        "filename": "shoulder_press_032.jpg",
+        "category": "shoulder_press",
+        "md5": "33a0f6427e26f4fb60ca774044e3f4a0",
+        "dhash": "102c2d4e2c4d445a",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_032.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_017.jpg",
+        "filename": "shoulder_press_017.jpg",
+        "category": "shoulder_press",
+        "md5": "aae41158d98b5038272a9b2302d9a497",
+        "dhash": "344a4a8c4a488c78",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_017.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_016.jpg",
+        "filename": "shoulder_press_016.jpg",
+        "category": "shoulder_press",
+        "md5": "6524951b8337c8bc63f3ee4baf0c0dca",
+        "dhash": "344a4a8c4a489c78",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_016.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_013.jpg",
+        "filename": "shoulder_press_013.jpg",
+        "category": "shoulder_press",
+        "md5": "2c971533e825adba58b2a52f5a60c23e",
+        "dhash": "102c2d4e2c4d443a",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_013.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_027.jpg",
+        "filename": "shoulder_press_027.jpg",
+        "category": "shoulder_press",
+        "md5": "7fe363146edb5cdcbe96e84dff00451b",
+        "dhash": "245a5a98585a8c58",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_027.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_005.jpg",
+        "filename": "shoulder_press_005.jpg",
+        "category": "shoulder_press",
+        "md5": "9d3fc98ff6af69657ef8d2c0647fdca6",
+        "dhash": "122d2d0e2c2cc658",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_005.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_029.jpg",
+        "filename": "shoulder_press_029.jpg",
+        "category": "shoulder_press",
+        "md5": "f2d2a2dfd4ff6d69a4c436db1a13a1fb",
+        "dhash": "102c2d4c2c4d4438",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_029.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_010.jpg",
+        "filename": "shoulder_press_010.jpg",
+        "category": "shoulder_press",
+        "md5": "baf74e759396a56bbbbe9ee019a72ab2",
+        "dhash": "1225254606248658",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_010.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_045.jpg",
+        "filename": "shoulder_press_045.jpg",
+        "category": "shoulder_press",
+        "md5": "fb189b0c0a09b51069fc0d42d9115db1",
+        "dhash": "1225254624248618",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_045.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_050.jpg",
+        "filename": "shoulder_press_050.jpg",
+        "category": "shoulder_press",
+        "md5": "3303e24d92fa59d0a34bdd669cf2e3d9",
+        "dhash": "100c2c4d4c4c443a",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_050.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_037.jpg",
+        "filename": "shoulder_press_037.jpg",
+        "category": "shoulder_press",
+        "md5": "4d05e8fb70a53924c011c99080e67b08",
+        "dhash": "102c2c4c2c4d4438",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_037.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_008.jpg",
+        "filename": "shoulder_press_008.jpg",
+        "category": "shoulder_press",
+        "md5": "2ab47ce6811d99e886e1edc16aa1e012",
+        "dhash": "1a25254625248e58",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_008.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_026.jpg",
+        "filename": "shoulder_press_026.jpg",
+        "category": "shoulder_press",
+        "md5": "ba9903c9de608e054d6f9cf0a474a9c1",
+        "dhash": "102c2d0e0c4d443a",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_026.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_002.jpg",
+        "filename": "shoulder_press_002.jpg",
+        "category": "shoulder_press",
+        "md5": "a763562e54fb13ae49824d6a69390a9a",
+        "dhash": "30484a0c4a4c543a",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_002.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_025.jpg",
+        "filename": "shoulder_press_025.jpg",
+        "category": "shoulder_press",
+        "md5": "d41ace09a3389fc07acde72eab63e714",
+        "dhash": "102c2c4d2c4d4438",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_025.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_048.jpg",
+        "filename": "shoulder_press_048.jpg",
+        "category": "shoulder_press",
+        "md5": "9983ee3c9b4a586f03a3b7abae9109ea",
+        "dhash": "344a4a8c0c488c78",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_048.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_035.jpg",
+        "filename": "shoulder_press_035.jpg",
+        "category": "shoulder_press",
+        "md5": "30827e8f18be144253cf64dfc544f7c0",
+        "dhash": "244a4a8c48488c58",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_035.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_049.jpg",
+        "filename": "shoulder_press_049.jpg",
+        "category": "shoulder_press",
+        "md5": "c173870b87ec840946f0ddf230dcd27e",
+        "dhash": "304c4c0c0c4c543a",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_049.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_009.jpg",
+        "filename": "shoulder_press_009.jpg",
+        "category": "shoulder_press",
+        "md5": "70f52c590acd63d7b179736bccd880a9",
+        "dhash": "100c4c4d2c4c543a",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_009.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_023.jpg",
+        "filename": "shoulder_press_023.jpg",
+        "category": "shoulder_press",
+        "md5": "0f3f81149678a105b9d615cb17ce60db",
+        "dhash": "344a4a4c48488c58",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_023.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_028.jpg",
+        "filename": "shoulder_press_028.jpg",
+        "category": "shoulder_press",
+        "md5": "04843e31ce91eeff823008eb67ddd871",
+        "dhash": "3048480c0e4c543a",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_028.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_021.jpg",
+        "filename": "shoulder_press_021.jpg",
+        "category": "shoulder_press",
+        "md5": "d997efd4133bb756bc1e38d4f213702f",
+        "dhash": "100c4c4d284c543a",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_021.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_031.jpg",
+        "filename": "shoulder_press_031.jpg",
+        "category": "shoulder_press",
+        "md5": "7bc1a63152ee3b042d46c9c60588dbd9",
+        "dhash": "1a25250625248e58",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_031.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_006.jpg",
+        "filename": "shoulder_press_006.jpg",
+        "category": "shoulder_press",
+        "md5": "f5dfce2f7df85e663566a5ca0c882b63",
+        "dhash": "34484a8c4a4c5c5a",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_006.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_030.jpg",
+        "filename": "shoulder_press_030.jpg",
+        "category": "shoulder_press",
+        "md5": "d6bfd57062b004baedd5babfea6609c2",
+        "dhash": "100c2c0c0c4c443a",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_030.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_003.jpg",
+        "filename": "shoulder_press_003.jpg",
+        "category": "shoulder_press",
+        "md5": "18db0b3a537bb7061c574e6de75b1469",
+        "dhash": "102c2c0e0c4d4458",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_003.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_018.jpg",
+        "filename": "shoulder_press_018.jpg",
+        "category": "shoulder_press",
+        "md5": "58e4ea3408a751f8bab52a111497e4d0",
+        "dhash": "1225254e25248618",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_018.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_044.jpg",
+        "filename": "shoulder_press_044.jpg",
+        "category": "shoulder_press",
+        "md5": "94d88728fb9b75989f579693c17ea73e",
+        "dhash": "1225254625248658",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_044.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_040.jpg",
+        "filename": "shoulder_press_040.jpg",
+        "category": "shoulder_press",
+        "md5": "d71710d207eaa4b011bf84274bcdc6ff",
+        "dhash": "245a5a9c5a588c78",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_040.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_012.jpg",
+        "filename": "shoulder_press_012.jpg",
+        "category": "shoulder_press",
+        "md5": "c946b9267e183cfa76b343315bdcfd24",
+        "dhash": "30484a0c0e4c5478",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_012.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_036.jpg",
+        "filename": "shoulder_press_036.jpg",
+        "category": "shoulder_press",
+        "md5": "472bd3dac11d5fb4a661b98bb28bd179",
+        "dhash": "100c4c0e0c4c5458",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_036.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_034.jpg",
+        "filename": "shoulder_press_034.jpg",
+        "category": "shoulder_press",
+        "md5": "a50e43e7e45b1736271aed5fac63d3dd",
+        "dhash": "30484a0e4a4c5478",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_034.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_041.jpg",
+        "filename": "shoulder_press_041.jpg",
+        "category": "shoulder_press",
+        "md5": "3f6ded5585ed101d4dfdeb51112e5473",
+        "dhash": "344a4a8c4a4c9c78",
+        "split_path": "datasets\\fitness\\processed\\train\\shoulder_press\\shoulder_press_041.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_027.jpg",
+        "filename": "squats_027.jpg",
+        "category": "squats",
+        "md5": "1735bde0f30834b83bac2ce47a40fe89",
+        "dhash": "34484a8c4a4c9c60",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_027.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_002.jpg",
+        "filename": "squats_002.jpg",
+        "category": "squats",
+        "md5": "780e7504453e84e97ca86f7add8dadae",
+        "dhash": "1a25254625248e70",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_002.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_031.jpg",
+        "filename": "squats_031.jpg",
+        "category": "squats",
+        "md5": "45157196a4f267278b8996c4b9d2046d",
+        "dhash": "100c2c0e0c4c5462",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_031.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_015.jpg",
+        "filename": "squats_015.jpg",
+        "category": "squats",
+        "md5": "57a9ed5576054854a21ef7a5a76b97e8",
+        "dhash": "344a4a8c4a489c60",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_015.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_042.jpg",
+        "filename": "squats_042.jpg",
+        "category": "squats",
+        "md5": "a18580f271f01b48729f6b61e9b064bb",
+        "dhash": "1224254624248630",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_042.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_012.jpg",
+        "filename": "squats_012.jpg",
+        "category": "squats",
+        "md5": "1aa57fcdd6aa937b5ac418eda9f741e7",
+        "dhash": "344a4a4c4c4c5c60",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_012.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_007.jpg",
+        "filename": "squats_007.jpg",
+        "category": "squats",
+        "md5": "4952fc6b951f294c30d6619a8e91a599",
+        "dhash": "34484a4c48489c20",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_007.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_037.jpg",
+        "filename": "squats_037.jpg",
+        "category": "squats",
+        "md5": "23ad8e1f8a60917aff3084fd4e13e131",
+        "dhash": "1225254625248670",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_037.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_014.jpg",
+        "filename": "squats_014.jpg",
+        "category": "squats",
+        "md5": "a86317321ec2da6ee039e265175f7b20",
+        "dhash": "122c2d4e2c2dc670",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_014.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_017.jpg",
+        "filename": "squats_017.jpg",
+        "category": "squats",
+        "md5": "a2c823183a16090f9df081502b662d8f",
+        "dhash": "122d2d0e0e2dc670",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_017.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_041.jpg",
+        "filename": "squats_041.jpg",
+        "category": "squats",
+        "md5": "cad0620dd36c236aaa6cb9c3f22526e3",
+        "dhash": "344a4a8c08488c60",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_041.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_026.jpg",
+        "filename": "squats_026.jpg",
+        "category": "squats",
+        "md5": "4fd21afcdedb34aa243f35d5eb045c8a",
+        "dhash": "344a4a8c4a4c9c20",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_026.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_025.jpg",
+        "filename": "squats_025.jpg",
+        "category": "squats",
+        "md5": "23fa71e5b75e690110a0903bb067f26e",
+        "dhash": "30484a0e0e4c5460",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_025.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_028.jpg",
+        "filename": "squats_028.jpg",
+        "category": "squats",
+        "md5": "32205b077333198df8e72ab5f9961dca",
+        "dhash": "245a5a9c58588c20",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_028.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_033.jpg",
+        "filename": "squats_033.jpg",
+        "category": "squats",
+        "md5": "fa5580191e45248153da5093341f9bde",
+        "dhash": "34484a8c4e4c9c22",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_033.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_011.jpg",
+        "filename": "squats_011.jpg",
+        "category": "squats",
+        "md5": "17bbf99674b8edccc7cfba6b73a9f625",
+        "dhash": "34484a4c4a489c60",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_011.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_034.jpg",
+        "filename": "squats_034.jpg",
+        "category": "squats",
+        "md5": "e0eeaadd5be3a2f8ef7075c01c8ecbe8",
+        "dhash": "344a4a8c0e489c60",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_034.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_009.jpg",
+        "filename": "squats_009.jpg",
+        "category": "squats",
+        "md5": "05807fbc2541ab64df8dda9e0c065d99",
+        "dhash": "344a4a8c4a488c20",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_009.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_029.jpg",
+        "filename": "squats_029.jpg",
+        "category": "squats",
+        "md5": "06938024e714f7b08d8b18644dd57faa",
+        "dhash": "304c480c0c4c5422",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_029.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_013.jpg",
+        "filename": "squats_013.jpg",
+        "category": "squats",
+        "md5": "9205d4b8f2f5f98dcbbba3e14728e041",
+        "dhash": "34484a8c0e4c5c60",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_013.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_038.jpg",
+        "filename": "squats_038.jpg",
+        "category": "squats",
+        "md5": "f12b1026d16b5ebf531bf0ddc6025453",
+        "dhash": "34484a4c484c5c20",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_038.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_048.jpg",
+        "filename": "squats_048.jpg",
+        "category": "squats",
+        "md5": "6fced597a3f7946db4af937e763f612c",
+        "dhash": "122c2d4e2d4d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_048.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_018.jpg",
+        "filename": "squats_018.jpg",
+        "category": "squats",
+        "md5": "4c36911289eb45f47eafc662b85e226d",
+        "dhash": "122c2d0e0c2dc670",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_018.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_008.jpg",
+        "filename": "squats_008.jpg",
+        "category": "squats",
+        "md5": "a34f923abcb9111512629707acce2c7b",
+        "dhash": "344a4a4c484c5c20",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_008.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_019.jpg",
+        "filename": "squats_019.jpg",
+        "category": "squats",
+        "md5": "e1c7443b0ec04faf725b7534906fccf5",
+        "dhash": "30484a0e0a4c5460",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_019.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_003.jpg",
+        "filename": "squats_003.jpg",
+        "category": "squats",
+        "md5": "98838ae25df35c4e649bcc5808896f40",
+        "dhash": "100c4c0c0c4c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_003.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_004.jpg",
+        "filename": "squats_004.jpg",
+        "category": "squats",
+        "md5": "cd8b180e54e059b125b6cccd6890a60a",
+        "dhash": "344a4a8c4a489c20",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_004.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_020.jpg",
+        "filename": "squats_020.jpg",
+        "category": "squats",
+        "md5": "621e61cd76c1d9533ba33cb92bf3e6f6",
+        "dhash": "244a4a8c4a488c60",
+        "split_path": "datasets\\fitness\\processed\\train\\squats\\squats_020.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_047.jpg",
+        "filename": "tricep_extensions_047.jpg",
+        "category": "tricep_extensions",
+        "md5": "9a32ed4a819ce740c0d2237e0fb47424",
+        "dhash": "1a25254625248618",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_047.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_027.jpg",
+        "filename": "tricep_extensions_027.jpg",
+        "category": "tricep_extensions",
+        "md5": "d1ed996c978a79a934fbdf332ca04151",
+        "dhash": "102c2c0e2c4c4438",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_027.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_041.jpg",
+        "filename": "tricep_extensions_041.jpg",
+        "category": "tricep_extensions",
+        "md5": "d2ad932f6903a8965a8f9a743c86be8a",
+        "dhash": "344a4a8c4a488c3c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_041.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_004.jpg",
+        "filename": "tricep_extensions_004.jpg",
+        "category": "tricep_extensions",
+        "md5": "a45499af32a63649e62cda0b0b22af77",
+        "dhash": "1a2525460624861c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_004.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_013.jpg",
+        "filename": "tricep_extensions_013.jpg",
+        "category": "tricep_extensions",
+        "md5": "26a6e56a32aa5b6060dc87e6526ee50b",
+        "dhash": "344a4a8c4a489c3c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_013.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_046.jpg",
+        "filename": "tricep_extensions_046.jpg",
+        "category": "tricep_extensions",
+        "md5": "73a7a845c329afd54b75885ca295fdac",
+        "dhash": "34484a8c4a4c5c2c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_046.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_021.jpg",
+        "filename": "tricep_extensions_021.jpg",
+        "category": "tricep_extensions",
+        "md5": "09caaa44b670fe1bfa56183efe1ab8de",
+        "dhash": "100c484d4c4c5438",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_021.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_040.jpg",
+        "filename": "tricep_extensions_040.jpg",
+        "category": "tricep_extensions",
+        "md5": "e0d8ce1e94a12c3bd15761e92233eecf",
+        "dhash": "100c4c4d084c5438",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_040.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_017.jpg",
+        "filename": "tricep_extensions_017.jpg",
+        "category": "tricep_extensions",
+        "md5": "20d48888be38e5561ea9ed88c2667184",
+        "dhash": "244a5a9c4a488c38",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_017.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_035.jpg",
+        "filename": "tricep_extensions_035.jpg",
+        "category": "tricep_extensions",
+        "md5": "4cafd6e49df0aef66e1c5cc52ebc45c0",
+        "dhash": "102c2c0e2c4d443c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_035.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_028.jpg",
+        "filename": "tricep_extensions_028.jpg",
+        "category": "tricep_extensions",
+        "md5": "457514ceb1791c187d64bb7b746c31fc",
+        "dhash": "122c2d0e0e2dc63c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_028.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_014.jpg",
+        "filename": "tricep_extensions_014.jpg",
+        "category": "tricep_extensions",
+        "md5": "7798448119a242f504d3f2402cb24bc7",
+        "dhash": "100c2c0e0c4d4438",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_014.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_024.jpg",
+        "filename": "tricep_extensions_024.jpg",
+        "category": "tricep_extensions",
+        "md5": "7a13f8c6a609874bd6504c7179dd6d27",
+        "dhash": "244a5a8c4a488c3c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_024.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_037.jpg",
+        "filename": "tricep_extensions_037.jpg",
+        "category": "tricep_extensions",
+        "md5": "13dd940440322b46e2efd3a929244959",
+        "dhash": "344a4a4c48488c3c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_037.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_039.jpg",
+        "filename": "tricep_extensions_039.jpg",
+        "category": "tricep_extensions",
+        "md5": "0b3a30f00399e083be8b1c8bad85181d",
+        "dhash": "344a4a8c4a489c2c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_039.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_026.jpg",
+        "filename": "tricep_extensions_026.jpg",
+        "category": "tricep_extensions",
+        "md5": "e16379b7533f0753eee1c1148d6b3d95",
+        "dhash": "100c0c4d4c4c5438",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_026.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_016.jpg",
+        "filename": "tricep_extensions_016.jpg",
+        "category": "tricep_extensions",
+        "md5": "c86398f3a8da282da92b85b371c5a536",
+        "dhash": "30484a0c4a4c543c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_016.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_006.jpg",
+        "filename": "tricep_extensions_006.jpg",
+        "category": "tricep_extensions",
+        "md5": "4d88f9db76d8d84387b35a5a72265cde",
+        "dhash": "244a4a0c48488c2c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_006.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_025.jpg",
+        "filename": "tricep_extensions_025.jpg",
+        "category": "tricep_extensions",
+        "md5": "22d0aa854ac9d1b6b264d580d45a3c72",
+        "dhash": "100c4c0c284c5438",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_025.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_005.jpg",
+        "filename": "tricep_extensions_005.jpg",
+        "category": "tricep_extensions",
+        "md5": "eaf434f493af21bb99432ca08097906d",
+        "dhash": "245a5a9c5a588c2c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_005.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_012.jpg",
+        "filename": "tricep_extensions_012.jpg",
+        "category": "tricep_extensions",
+        "md5": "4ff51e8d87ccb4789fc461c64be6e65c",
+        "dhash": "244a4a8c4a488c3c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_012.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_001.jpg",
+        "filename": "tricep_extensions_001.jpg",
+        "category": "tricep_extensions",
+        "md5": "ecbd278bd4a79942becd681f21feb6a4",
+        "dhash": "344a4a4c4a4c1c38",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_001.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_032.jpg",
+        "filename": "tricep_extensions_032.jpg",
+        "category": "tricep_extensions",
+        "md5": "4614e974f6861bcd8bb1fb5be1dc51b8",
+        "dhash": "122d2d4e2d2dc618",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_032.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_033.jpg",
+        "filename": "tricep_extensions_033.jpg",
+        "category": "tricep_extensions",
+        "md5": "17b933625c372b6fe1ebf9719dda7db0",
+        "dhash": "122c2d0e0e4d4438",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_033.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_036.jpg",
+        "filename": "tricep_extensions_036.jpg",
+        "category": "tricep_extensions",
+        "md5": "8d159b55642803929adb04b8ee841fd2",
+        "dhash": "100c2c0e0c4d443c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_036.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_022.jpg",
+        "filename": "tricep_extensions_022.jpg",
+        "category": "tricep_extensions",
+        "md5": "d0c5ff5a297c44762553265ab06872b6",
+        "dhash": "100c2c0c0c4d4438",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_022.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_003.jpg",
+        "filename": "tricep_extensions_003.jpg",
+        "category": "tricep_extensions",
+        "md5": "0b967830207832575ea1a11349eab836",
+        "dhash": "122c2d0e0c2d4638",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_003.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_002.jpg",
+        "filename": "tricep_extensions_002.jpg",
+        "category": "tricep_extensions",
+        "md5": "fd4138957e47c74e32603f506d6bbd06",
+        "dhash": "1a2525462524861c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_002.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_029.jpg",
+        "filename": "tricep_extensions_029.jpg",
+        "category": "tricep_extensions",
+        "md5": "6f3406fd9b0c433d1520752d7452fd2c",
+        "dhash": "344a4a4c4a489c2c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_029.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_030.jpg",
+        "filename": "tricep_extensions_030.jpg",
+        "category": "tricep_extensions",
+        "md5": "2ce2064eae3d6a973abffec56934d2e5",
+        "dhash": "245a5a985a588c2c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_030.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_009.jpg",
+        "filename": "tricep_extensions_009.jpg",
+        "category": "tricep_extensions",
+        "md5": "bbbd8a9cc3ea2da35744c43ffc9370a3",
+        "dhash": "1a25254625248e1c",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_009.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_034.jpg",
+        "filename": "tricep_extensions_034.jpg",
+        "category": "tricep_extensions",
+        "md5": "4e7d66abf01a97caa789e914d532bb9c",
+        "dhash": "102c2c4c4c4d4438",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_034.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_018.jpg",
+        "filename": "tricep_extensions_018.jpg",
+        "category": "tricep_extensions",
+        "md5": "ab349a8deb2526e760f2ee1d55099902",
+        "dhash": "122c2d4e0c2dc638",
+        "split_path": "datasets\\fitness\\processed\\train\\tricep_extensions\\tricep_extensions_018.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_018.jpg",
+        "filename": "walking_018.jpg",
+        "category": "walking",
+        "md5": "3a5cf4303a316648709ba19fe8d650d8",
+        "dhash": "122d2d4c2c2c8630",
+        "split_path": "datasets\\fitness\\processed\\train\\walking\\walking_018.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_007.jpg",
+        "filename": "walking_007.jpg",
+        "category": "walking",
+        "md5": "984e937dce7be945118530879ded455b",
+        "dhash": "100c0c4c4d4c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\walking\\walking_007.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_038.jpg",
+        "filename": "walking_038.jpg",
+        "category": "walking",
+        "md5": "d6222694ac362a0cfb227bd75c46a8bd",
+        "dhash": "100c2c0e0c4c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\walking\\walking_038.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_021.jpg",
+        "filename": "walking_021.jpg",
+        "category": "walking",
+        "md5": "ef9d3c2c4732933e83915155e01304bd",
+        "dhash": "122c2d4c2d2d4430",
+        "split_path": "datasets\\fitness\\processed\\train\\walking\\walking_021.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_041.jpg",
+        "filename": "walking_041.jpg",
+        "category": "walking",
+        "md5": "5552afd462e65e67778dcd7e9f3f09e6",
+        "dhash": "1a25254607248e30",
+        "split_path": "datasets\\fitness\\processed\\train\\walking\\walking_041.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_011.jpg",
+        "filename": "walking_011.jpg",
+        "category": "walking",
+        "md5": "5d63a9e00389f7e29b4db71d0d61ccff",
+        "dhash": "344a4a4c4a489c30",
+        "split_path": "datasets\\fitness\\processed\\train\\walking\\walking_011.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_017.jpg",
+        "filename": "walking_017.jpg",
+        "category": "walking",
+        "md5": "b7737c98fb3d5640e6184de9688957a8",
+        "dhash": "3048484d4c4c5432",
+        "split_path": "datasets\\fitness\\processed\\train\\walking\\walking_017.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_040.jpg",
+        "filename": "walking_040.jpg",
+        "category": "walking",
+        "md5": "c96c173989b27e6b8ba1201734145dd3",
+        "dhash": "244a4a8c48488c30",
+        "split_path": "datasets\\fitness\\processed\\train\\walking\\walking_040.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_006.jpg",
+        "filename": "walking_006.jpg",
+        "category": "walking",
+        "md5": "2059c0dad13aff83f1a1697740fc61c8",
+        "dhash": "100c0c0e2c4c5430",
+        "split_path": "datasets\\fitness\\processed\\train\\walking\\walking_006.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_030.jpg",
+        "filename": "walking_030.jpg",
+        "category": "walking",
+        "md5": "3a1e8af4d6dbbc1cd699ccbb33f21977",
+        "dhash": "344a4a8c0a488c30",
+        "split_path": "datasets\\fitness\\processed\\train\\walking\\walking_030.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_010.jpg",
+        "filename": "walking_010.jpg",
+        "category": "walking",
+        "md5": "33a3c484f0e9b0558a69e12aa7dd5ce6",
+        "dhash": "1225254e25248630",
+        "split_path": "datasets\\fitness\\processed\\train\\walking\\walking_010.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_014.jpg",
+        "filename": "walking_014.jpg",
+        "category": "walking",
+        "md5": "cdf51d143a58c4931980107b045474f8",
+        "dhash": "122d2d4c2d2c8630",
+        "split_path": "datasets\\fitness\\processed\\train\\walking\\walking_014.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_003.jpg",
+        "filename": "walking_003.jpg",
+        "category": "walking",
+        "md5": "2f6cb84aa999648df10afe6fbfb449ad",
+        "dhash": "100c2c0e0e4c5430",
+        "split_path": "datasets\\fitness\\processed\\train\\walking\\walking_003.jpg"
+      }
+    ],
+    "val": [
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_039.jpg",
+        "filename": "bench_press_039.jpg",
+        "category": "bench_press",
+        "md5": "9ca8151a27461eddacbf996666a90d41",
+        "dhash": "245a5a9c5a588c58",
+        "split_path": "datasets\\fitness\\processed\\val\\bench_press\\bench_press_039.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_007.jpg",
+        "filename": "bench_press_007.jpg",
+        "category": "bench_press",
+        "md5": "d51b876753b93e94ffb44c059136e19c",
+        "dhash": "34484a8c4a4c5c18",
+        "split_path": "datasets\\fitness\\processed\\val\\bench_press\\bench_press_007.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_009.jpg",
+        "filename": "bench_press_009.jpg",
+        "category": "bench_press",
+        "md5": "20192c982e04bd7541da477708defcc3",
+        "dhash": "122c2d0e0e4d4418",
+        "split_path": "datasets\\fitness\\processed\\val\\bench_press\\bench_press_009.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_016.jpg",
+        "filename": "bench_press_016.jpg",
+        "category": "bench_press",
+        "md5": "ab12a40806d08c6c9b4525ff4ae4c697",
+        "dhash": "122c2d4e2c4d441a",
+        "split_path": "datasets\\fitness\\processed\\val\\bench_press\\bench_press_016.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_007.jpg",
+        "filename": "bicep_curls_007.jpg",
+        "category": "bicep_curls",
+        "md5": "945a308994a7052f1c5ccc9802c4ef66",
+        "dhash": "30484a4c484c5c30",
+        "split_path": "datasets\\fitness\\processed\\val\\bicep_curls\\bicep_curls_007.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_027.jpg",
+        "filename": "bicep_curls_027.jpg",
+        "category": "bicep_curls",
+        "md5": "01332a77d4bb6c6f4539609c8d4cfd99",
+        "dhash": "122c2d4e2d4dc630",
+        "split_path": "datasets\\fitness\\processed\\val\\bicep_curls\\bicep_curls_027.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_009.jpg",
+        "filename": "bicep_curls_009.jpg",
+        "category": "bicep_curls",
+        "md5": "5b78bf0fb47c3e18b4797f0dae3c19c7",
+        "dhash": "34484a8c4a4c9c30",
+        "split_path": "datasets\\fitness\\processed\\val\\bicep_curls\\bicep_curls_009.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_037.jpg",
+        "filename": "bicep_curls_037.jpg",
+        "category": "bicep_curls",
+        "md5": "30385f0590e16d9e3c2a376750438304",
+        "dhash": "344a4a4c4c4c5c30",
+        "split_path": "datasets\\fitness\\processed\\val\\bicep_curls\\bicep_curls_037.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_015.jpg",
+        "filename": "deadlift_015.jpg",
+        "category": "deadlift",
+        "md5": "830abd24d6512075e2ae68b236800d43",
+        "dhash": "344a4a8c4a488c70",
+        "split_path": "datasets\\fitness\\processed\\val\\deadlift\\deadlift_015.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_006.jpg",
+        "filename": "deadlift_006.jpg",
+        "category": "deadlift",
+        "md5": "390fc52c09e57910a505204249f35f80",
+        "dhash": "344a4a8c0c489c30",
+        "split_path": "datasets\\fitness\\processed\\val\\deadlift\\deadlift_006.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_019.jpg",
+        "filename": "deadlift_019.jpg",
+        "category": "deadlift",
+        "md5": "1633791c0d47c4eec0d00abe85a4704b",
+        "dhash": "245a5a9c5a588c70",
+        "split_path": "datasets\\fitness\\processed\\val\\deadlift\\deadlift_019.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_027.jpg",
+        "filename": "deadlift_027.jpg",
+        "category": "deadlift",
+        "md5": "6eb7c70b158ffadb19eac4ac418d912e",
+        "dhash": "24585a985a5a8c70",
+        "split_path": "datasets\\fitness\\processed\\val\\deadlift\\deadlift_027.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_004.jpg",
+        "filename": "lunges_004.jpg",
+        "category": "lunges",
+        "md5": "3169279c047acd0c8a5d37d4f6305fb0",
+        "dhash": "122c2d4e2c2dc632",
+        "split_path": "datasets\\fitness\\processed\\val\\lunges\\lunges_004.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_032.jpg",
+        "filename": "lunges_032.jpg",
+        "category": "lunges",
+        "md5": "9ecefd158193fe27677e3de910e2b555",
+        "dhash": "1225254624248630",
+        "split_path": "datasets\\fitness\\processed\\val\\lunges\\lunges_032.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_030.jpg",
+        "filename": "lunges_030.jpg",
+        "category": "lunges",
+        "md5": "9529100f95c75ab5c2d8c379d945db99",
+        "dhash": "102c2c4c4c4d4430",
+        "split_path": "datasets\\fitness\\processed\\val\\lunges\\lunges_030.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_039.jpg",
+        "filename": "planks_039.jpg",
+        "category": "planks",
+        "md5": "81b778c7edf281f19421c3722f033ca9",
+        "dhash": "08100c4c4d4c4c30",
+        "split_path": "datasets\\fitness\\processed\\val\\planks\\planks_039.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_043.jpg",
+        "filename": "planks_043.jpg",
+        "category": "planks",
+        "md5": "a2d542e7a46bceb24c9a2f58f45511dd",
+        "dhash": "08104c4c0e4c4c30",
+        "split_path": "datasets\\fitness\\processed\\val\\planks\\planks_043.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_004.jpg",
+        "filename": "planks_004.jpg",
+        "category": "planks",
+        "md5": "7b4104f8c83e6df345e25ce28f4ec035",
+        "dhash": "08344a4a8c484c34",
+        "split_path": "datasets\\fitness\\processed\\val\\planks\\planks_004.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_017.jpg",
+        "filename": "planks_017.jpg",
+        "category": "planks",
+        "md5": "b87df5f7ff75678aa583a3ed433e5067",
+        "dhash": "08102c2d0e4c4c72",
+        "split_path": "datasets\\fitness\\processed\\val\\planks\\planks_017.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_004.jpg",
+        "filename": "pullups_004.jpg",
+        "category": "pullups",
+        "md5": "5094ce1d8389488371491adf8637e03e",
+        "dhash": "245a5a9c58588c30",
+        "split_path": "datasets\\fitness\\processed\\val\\pullups\\pullups_004.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_032.jpg",
+        "filename": "pullups_032.jpg",
+        "category": "pullups",
+        "md5": "71fc947b2149f97dff371fb3bf350870",
+        "dhash": "344a4a4c48481c30",
+        "split_path": "datasets\\fitness\\processed\\val\\pullups\\pullups_032.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_018.jpg",
+        "filename": "pushups_018.jpg",
+        "category": "pushups",
+        "md5": "ab6f44662be5631d6fcda791e1dcc0e0",
+        "dhash": "1024585a98589834",
+        "split_path": "datasets\\fitness\\processed\\val\\pushups\\pushups_018.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_021.jpg",
+        "filename": "pushups_021.jpg",
+        "category": "pushups",
+        "md5": "fff6d7a7d3d761346b36ec88369ef695",
+        "dhash": "08102c2d0c4c4c32",
+        "split_path": "datasets\\fitness\\processed\\val\\pushups\\pushups_021.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_032.jpg",
+        "filename": "pushups_032.jpg",
+        "category": "pushups",
+        "md5": "602fc8c4ae21d5f36c868c0aebdb49b7",
+        "dhash": "08100c484d4c4c30",
+        "split_path": "datasets\\fitness\\processed\\val\\pushups\\pushups_032.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_004.jpg",
+        "filename": "running_004.jpg",
+        "category": "running",
+        "md5": "b10673749abed6e335c9a725099903ff",
+        "dhash": "34484a8c0c4c5c32",
+        "split_path": "datasets\\fitness\\processed\\val\\running\\running_004.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_002.jpg",
+        "filename": "running_002.jpg",
+        "category": "running",
+        "md5": "98ea596714d7c2a503366473aefb30fb",
+        "dhash": "24585a985a5a8c30",
+        "split_path": "datasets\\fitness\\processed\\val\\running\\running_002.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_043.jpg",
+        "filename": "shoulder_press_043.jpg",
+        "category": "shoulder_press",
+        "md5": "83b5cf5b1bd961332d748352593fa48d",
+        "dhash": "304c4c0e084c5458",
+        "split_path": "datasets\\fitness\\processed\\val\\shoulder_press\\shoulder_press_043.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_022.jpg",
+        "filename": "shoulder_press_022.jpg",
+        "category": "shoulder_press",
+        "md5": "536b8941c3871673030c292204facdc1",
+        "dhash": "304c4c0e0e4c5478",
+        "split_path": "datasets\\fitness\\processed\\val\\shoulder_press\\shoulder_press_022.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_046.jpg",
+        "filename": "shoulder_press_046.jpg",
+        "category": "shoulder_press",
+        "md5": "5122dee4449667499918dc4926367571",
+        "dhash": "100c2c4d4c4c543a",
+        "split_path": "datasets\\fitness\\processed\\val\\shoulder_press\\shoulder_press_046.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_039.jpg",
+        "filename": "shoulder_press_039.jpg",
+        "category": "shoulder_press",
+        "md5": "9695c3e2d9665c9bbbe451734501b1d3",
+        "dhash": "1a25254624248e58",
+        "split_path": "datasets\\fitness\\processed\\val\\shoulder_press\\shoulder_press_039.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_046.jpg",
+        "filename": "squats_046.jpg",
+        "category": "squats",
+        "md5": "33bdba9ba2117398abcf6efad0602360",
+        "dhash": "344a4a8c0c489c20",
+        "split_path": "datasets\\fitness\\processed\\val\\squats\\squats_046.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_016.jpg",
+        "filename": "squats_016.jpg",
+        "category": "squats",
+        "md5": "3fe05eda08ffb34cae2874db4649a667",
+        "dhash": "344a4a8c4a488c60",
+        "split_path": "datasets\\fitness\\processed\\val\\squats\\squats_016.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_001.jpg",
+        "filename": "squats_001.jpg",
+        "category": "squats",
+        "md5": "0380f70bd1456278f702c280523336bc",
+        "dhash": "1a25252424248670",
+        "split_path": "datasets\\fitness\\processed\\val\\squats\\squats_001.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_042.jpg",
+        "filename": "tricep_extensions_042.jpg",
+        "category": "tricep_extensions",
+        "md5": "895530e9ff0e38ff8d92f8cb1e8e1451",
+        "dhash": "122c2d4e2c2dc638",
+        "split_path": "datasets\\fitness\\processed\\val\\tricep_extensions\\tricep_extensions_042.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_023.jpg",
+        "filename": "tricep_extensions_023.jpg",
+        "category": "tricep_extensions",
+        "md5": "a9e6215dabecfd5fe6e4acce05b4e3e8",
+        "dhash": "34484a4c48489c3c",
+        "split_path": "datasets\\fitness\\processed\\val\\tricep_extensions\\tricep_extensions_023.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_015.jpg",
+        "filename": "tricep_extensions_015.jpg",
+        "category": "tricep_extensions",
+        "md5": "33d79ed09cf7e6aa7599246a9f5b4471",
+        "dhash": "344a4a0c48489c3c",
+        "split_path": "datasets\\fitness\\processed\\val\\tricep_extensions\\tricep_extensions_015.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_020.jpg",
+        "filename": "tricep_extensions_020.jpg",
+        "category": "tricep_extensions",
+        "md5": "07cf1f045f323a63842560f625b12547",
+        "dhash": "344a4a8c0a489c2c",
+        "split_path": "datasets\\fitness\\processed\\val\\tricep_extensions\\tricep_extensions_020.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_032.jpg",
+        "filename": "walking_032.jpg",
+        "category": "walking",
+        "md5": "9d6c90bce6af176a3302dea7ec84cd0e",
+        "dhash": "100c0c4d4c4c5432",
+        "split_path": "datasets\\fitness\\processed\\val\\walking\\walking_032.jpg"
+      }
+    ],
+    "test": [
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_017.jpg",
+        "filename": "bench_press_017.jpg",
+        "category": "bench_press",
+        "md5": "00b52bb6b8d923417577098508d8be75",
+        "dhash": "244a4a4c48488c30",
+        "split_path": "datasets\\fitness\\processed\\test\\bench_press\\bench_press_017.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_020.jpg",
+        "filename": "bench_press_020.jpg",
+        "category": "bench_press",
+        "md5": "f7ab562c4bfe712d4b6c0208718e36ca",
+        "dhash": "100c484d4c4c541a",
+        "split_path": "datasets\\fitness\\processed\\test\\bench_press\\bench_press_020.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_002.jpg",
+        "filename": "bench_press_002.jpg",
+        "category": "bench_press",
+        "md5": "3a87894be77d18978898d245e78e7c87",
+        "dhash": "1a25254606248e18",
+        "split_path": "datasets\\fitness\\processed\\test\\bench_press\\bench_press_002.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_008.jpg",
+        "filename": "bench_press_008.jpg",
+        "category": "bench_press",
+        "md5": "279344b80add7b70d5a7039e745cadb9",
+        "dhash": "122525462524c618",
+        "split_path": "datasets\\fitness\\processed\\test\\bench_press\\bench_press_008.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bench_press\\bench_press_048.jpg",
+        "filename": "bench_press_048.jpg",
+        "category": "bench_press",
+        "md5": "65185aa9d3e174928be359eb5cfe1c71",
+        "dhash": "122d2d462c2d4618",
+        "split_path": "datasets\\fitness\\processed\\test\\bench_press\\bench_press_048.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_032.jpg",
+        "filename": "bicep_curls_032.jpg",
+        "category": "bicep_curls",
+        "md5": "d8f11add4578b4ecfa3ac28a7adfbb3f",
+        "dhash": "122c2d4e2c4d4430",
+        "split_path": "datasets\\fitness\\processed\\test\\bicep_curls\\bicep_curls_032.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_004.jpg",
+        "filename": "bicep_curls_004.jpg",
+        "category": "bicep_curls",
+        "md5": "2b312ff8c30083cacea7ff61fbc3c218",
+        "dhash": "1a25254607248e10",
+        "split_path": "datasets\\fitness\\processed\\test\\bicep_curls\\bicep_curls_004.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_018.jpg",
+        "filename": "bicep_curls_018.jpg",
+        "category": "bicep_curls",
+        "md5": "c36bcce51bb8fae3be43f26362509c87",
+        "dhash": "122c2d0e2c2dc638",
+        "split_path": "datasets\\fitness\\processed\\test\\bicep_curls\\bicep_curls_018.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_041.jpg",
+        "filename": "bicep_curls_041.jpg",
+        "category": "bicep_curls",
+        "md5": "daa65debaf1a21a2d556af969745be17",
+        "dhash": "245a5a1c58588c70",
+        "split_path": "datasets\\fitness\\processed\\test\\bicep_curls\\bicep_curls_041.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_050.jpg",
+        "filename": "bicep_curls_050.jpg",
+        "category": "bicep_curls",
+        "md5": "092f27725a9521a867446da5c5c6ccc8",
+        "dhash": "34484a8c0e4c5c30",
+        "split_path": "datasets\\fitness\\processed\\test\\bicep_curls\\bicep_curls_050.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\bicep_curls\\bicep_curls_025.jpg",
+        "filename": "bicep_curls_025.jpg",
+        "category": "bicep_curls",
+        "md5": "f1b6ab0619d9f6b8bd07097c747dae2a",
+        "dhash": "304c4c0e0e4c5430",
+        "split_path": "datasets\\fitness\\processed\\test\\bicep_curls\\bicep_curls_025.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_050.jpg",
+        "filename": "deadlift_050.jpg",
+        "category": "deadlift",
+        "md5": "d5b821cd8ddc89b056f8107b577df504",
+        "dhash": "102c2d0e0e4d4430",
+        "split_path": "datasets\\fitness\\processed\\test\\deadlift\\deadlift_050.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_004.jpg",
+        "filename": "deadlift_004.jpg",
+        "category": "deadlift",
+        "md5": "443d2a82e48f9da7a761c3fc81739a81",
+        "dhash": "122d2d4e2c2dc630",
+        "split_path": "datasets\\fitness\\processed\\test\\deadlift\\deadlift_004.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_016.jpg",
+        "filename": "deadlift_016.jpg",
+        "category": "deadlift",
+        "md5": "aea0a76af1be18daf2d9eafd3b06250b",
+        "dhash": "122c2d0e0c6dc630",
+        "split_path": "datasets\\fitness\\processed\\test\\deadlift\\deadlift_016.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_005.jpg",
+        "filename": "deadlift_005.jpg",
+        "category": "deadlift",
+        "md5": "2031c6eb6e9da9bce2025ac876ae110f",
+        "dhash": "344a4a8c0e485c30",
+        "split_path": "datasets\\fitness\\processed\\test\\deadlift\\deadlift_005.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\deadlift\\deadlift_022.jpg",
+        "filename": "deadlift_022.jpg",
+        "category": "deadlift",
+        "md5": "003c9e389422ca1f8a635575d0caf312",
+        "dhash": "30484a4c4a4c5c30",
+        "split_path": "datasets\\fitness\\processed\\test\\deadlift\\deadlift_022.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_001.jpg",
+        "filename": "lunges_001.jpg",
+        "category": "lunges",
+        "md5": "dc4067ed51cc89025755a1d546aec2ba",
+        "dhash": "244a5a8c4a488c30",
+        "split_path": "datasets\\fitness\\processed\\test\\lunges\\lunges_001.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_023.jpg",
+        "filename": "lunges_023.jpg",
+        "category": "lunges",
+        "md5": "0fc7e85bab1eb5da0b243a2d7b855861",
+        "dhash": "245a5a9c585a8c30",
+        "split_path": "datasets\\fitness\\processed\\test\\lunges\\lunges_023.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_049.jpg",
+        "filename": "lunges_049.jpg",
+        "category": "lunges",
+        "md5": "c0fc9ecad9221e2ac5446fe9ea0672e5",
+        "dhash": "245a5a1c185a8c30",
+        "split_path": "datasets\\fitness\\processed\\test\\lunges\\lunges_049.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\lunges\\lunges_044.jpg",
+        "filename": "lunges_044.jpg",
+        "category": "lunges",
+        "md5": "9035418dc49c84774025c4120c0d4e44",
+        "dhash": "244a4a9c48488c30",
+        "split_path": "datasets\\fitness\\processed\\test\\lunges\\lunges_044.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_021.jpg",
+        "filename": "planks_021.jpg",
+        "category": "planks",
+        "md5": "ded8f65d329f01cb0e75bac944102cd9",
+        "dhash": "08102c2d4c2c4c72",
+        "split_path": "datasets\\fitness\\processed\\test\\planks\\planks_021.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_025.jpg",
+        "filename": "planks_025.jpg",
+        "category": "planks",
+        "md5": "a215a360e0c8a5faf7c4db5d28b263e7",
+        "dhash": "08100c4c0c4c4c32",
+        "split_path": "datasets\\fitness\\processed\\test\\planks\\planks_025.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_008.jpg",
+        "filename": "planks_008.jpg",
+        "category": "planks",
+        "md5": "8178ebebc5ae031ea43bcbb53af0b218",
+        "dhash": "08100c2c0e0c4c32",
+        "split_path": "datasets\\fitness\\processed\\test\\planks\\planks_008.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_002.jpg",
+        "filename": "planks_002.jpg",
+        "category": "planks",
+        "md5": "b62a15612adbfa5432b93f9414e03ad1",
+        "dhash": "0824585a9c589830",
+        "split_path": "datasets\\fitness\\processed\\test\\planks\\planks_002.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\planks\\planks_034.jpg",
+        "filename": "planks_034.jpg",
+        "category": "planks",
+        "md5": "e2f601ed064d6e0d5867454bcfeb5c84",
+        "dhash": "041a25254624a67a",
+        "split_path": "datasets\\fitness\\processed\\test\\planks\\planks_034.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_038.jpg",
+        "filename": "pullups_038.jpg",
+        "category": "pullups",
+        "md5": "71336caf3e8afef5aef8367e6928df56",
+        "dhash": "245a5a1c58588c30",
+        "split_path": "datasets\\fitness\\processed\\test\\pullups\\pullups_038.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_005.jpg",
+        "filename": "pullups_005.jpg",
+        "category": "pullups",
+        "md5": "2b34c070b0fbfae98497be48a1676dd3",
+        "dhash": "1a25250624248630",
+        "split_path": "datasets\\fitness\\processed\\test\\pullups\\pullups_005.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pullups\\pullups_003.jpg",
+        "filename": "pullups_003.jpg",
+        "category": "pullups",
+        "md5": "f91da9cb7c483c4747092f4f71f0acdc",
+        "dhash": "122c2d0e0c4d4430",
+        "split_path": "datasets\\fitness\\processed\\test\\pullups\\pullups_003.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_043.jpg",
+        "filename": "pushups_043.jpg",
+        "category": "pushups",
+        "md5": "d72773ad0a4913acea5bfa45f8f02c1b",
+        "dhash": "1024484a8c488c34",
+        "split_path": "datasets\\fitness\\processed\\test\\pushups\\pushups_043.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_005.jpg",
+        "filename": "pushups_005.jpg",
+        "category": "pushups",
+        "md5": "81bd0ceeca67d3e43a50750329544339",
+        "dhash": "08102c2d0e0c4c32",
+        "split_path": "datasets\\fitness\\processed\\test\\pushups\\pushups_005.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_009.jpg",
+        "filename": "pushups_009.jpg",
+        "category": "pushups",
+        "md5": "18780538da6b8809146e3ba33d4a23d6",
+        "dhash": "0834484a4c4a4c30",
+        "split_path": "datasets\\fitness\\processed\\test\\pushups\\pushups_009.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\pushups\\pushups_040.jpg",
+        "filename": "pushups_040.jpg",
+        "category": "pushups",
+        "md5": "de62dae8d22e437ce82f71e440f86962",
+        "dhash": "08100c4c4d4d4c30",
+        "split_path": "datasets\\fitness\\processed\\test\\pushups\\pushups_040.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_037.jpg",
+        "filename": "running_037.jpg",
+        "category": "running",
+        "md5": "4a52e5dc40c8ea78be27b18fe52a44d7",
+        "dhash": "122d2d0e0e2dc630",
+        "split_path": "datasets\\fitness\\processed\\test\\running\\running_037.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_044.jpg",
+        "filename": "running_044.jpg",
+        "category": "running",
+        "md5": "3fe6f1b7fdc8572d09747166e845cdf1",
+        "dhash": "102c2c4c2c4d4430",
+        "split_path": "datasets\\fitness\\processed\\test\\running\\running_044.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\running\\running_003.jpg",
+        "filename": "running_003.jpg",
+        "category": "running",
+        "md5": "4d28ee190d4805a987b9eeeb7db2949a",
+        "dhash": "122c2d4e2c2d4630",
+        "split_path": "datasets\\fitness\\processed\\test\\running\\running_003.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_042.jpg",
+        "filename": "shoulder_press_042.jpg",
+        "category": "shoulder_press",
+        "md5": "73d3cdb913ca3e45ffd5c1acc007a0c0",
+        "dhash": "244a4a8c4a488c78",
+        "split_path": "datasets\\fitness\\processed\\test\\shoulder_press\\shoulder_press_042.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_004.jpg",
+        "filename": "shoulder_press_004.jpg",
+        "category": "shoulder_press",
+        "md5": "22d49cd90f6647be0bc8bcd314a33275",
+        "dhash": "24585a985a5a8c58",
+        "split_path": "datasets\\fitness\\processed\\test\\shoulder_press\\shoulder_press_004.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_015.jpg",
+        "filename": "shoulder_press_015.jpg",
+        "category": "shoulder_press",
+        "md5": "0e6e3a49128d97f08159753502c16e85",
+        "dhash": "344a4a4848488c78",
+        "split_path": "datasets\\fitness\\processed\\test\\shoulder_press\\shoulder_press_015.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_020.jpg",
+        "filename": "shoulder_press_020.jpg",
+        "category": "shoulder_press",
+        "md5": "240048fc8bc65633bf4f610c78f1e824",
+        "dhash": "344a4a8c0c489c78",
+        "split_path": "datasets\\fitness\\processed\\test\\shoulder_press\\shoulder_press_020.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_014.jpg",
+        "filename": "shoulder_press_014.jpg",
+        "category": "shoulder_press",
+        "md5": "c221c506943bf1d9d499c1ed20dc2e67",
+        "dhash": "122c2d4c2d2dc618",
+        "split_path": "datasets\\fitness\\processed\\test\\shoulder_press\\shoulder_press_014.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\shoulder_press\\shoulder_press_011.jpg",
+        "filename": "shoulder_press_011.jpg",
+        "category": "shoulder_press",
+        "md5": "04ecf4156f5fd33df26a05795f99caa7",
+        "dhash": "102c2d0e0c4d4458",
+        "split_path": "datasets\\fitness\\processed\\test\\shoulder_press\\shoulder_press_011.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_005.jpg",
+        "filename": "squats_005.jpg",
+        "category": "squats",
+        "md5": "cf31d03542a84e7dbc951169a33e05c5",
+        "dhash": "122c2d0e0c2dc632",
+        "split_path": "datasets\\fitness\\processed\\test\\squats\\squats_005.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_023.jpg",
+        "filename": "squats_023.jpg",
+        "category": "squats",
+        "md5": "dbe3073a440786ebe2ad3ccfe0c7ba78",
+        "dhash": "30484a8c4a4c5c60",
+        "split_path": "datasets\\fitness\\processed\\test\\squats\\squats_023.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_035.jpg",
+        "filename": "squats_035.jpg",
+        "category": "squats",
+        "md5": "a41d638aa4d75ea03e3f6f94c59c889a",
+        "dhash": "304c480e0e4c5420",
+        "split_path": "datasets\\fitness\\processed\\test\\squats\\squats_035.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_021.jpg",
+        "filename": "squats_021.jpg",
+        "category": "squats",
+        "md5": "62d23798ac4785fa834c1650f7dbde5b",
+        "dhash": "100c0c0e2c4c4462",
+        "split_path": "datasets\\fitness\\processed\\test\\squats\\squats_021.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\squats\\squats_010.jpg",
+        "filename": "squats_010.jpg",
+        "category": "squats",
+        "md5": "37e16b53bf24c1f14cc4cb9ce02f5eb2",
+        "dhash": "122c2d4e2c4dc672",
+        "split_path": "datasets\\fitness\\processed\\test\\squats\\squats_010.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_019.jpg",
+        "filename": "tricep_extensions_019.jpg",
+        "category": "tricep_extensions",
+        "md5": "527b5ed442f0b583124966a8717327d1",
+        "dhash": "30484a4c4c4c5c3c",
+        "split_path": "datasets\\fitness\\processed\\test\\tricep_extensions\\tricep_extensions_019.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_010.jpg",
+        "filename": "tricep_extensions_010.jpg",
+        "category": "tricep_extensions",
+        "md5": "554bef55ff35119465f9b44388b29ec8",
+        "dhash": "30484c0c084c543c",
+        "split_path": "datasets\\fitness\\processed\\test\\tricep_extensions\\tricep_extensions_010.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_038.jpg",
+        "filename": "tricep_extensions_038.jpg",
+        "category": "tricep_extensions",
+        "md5": "db7f07e0fb736dedfc8409dadcf5d3e9",
+        "dhash": "244a4a8c4a488c2c",
+        "split_path": "datasets\\fitness\\processed\\test\\tricep_extensions\\tricep_extensions_038.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_007.jpg",
+        "filename": "tricep_extensions_007.jpg",
+        "category": "tricep_extensions",
+        "md5": "87fa3fef7a75a3cdb6c8f457d33aad1b",
+        "dhash": "344a4a8c0e485c38",
+        "split_path": "datasets\\fitness\\processed\\test\\tricep_extensions\\tricep_extensions_007.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\tricep_extensions\\tricep_extensions_008.jpg",
+        "filename": "tricep_extensions_008.jpg",
+        "category": "tricep_extensions",
+        "md5": "225d1f960eca825d4142fa78b11e568c",
+        "dhash": "344a4a8c4a488c2c",
+        "split_path": "datasets\\fitness\\processed\\test\\tricep_extensions\\tricep_extensions_008.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_039.jpg",
+        "filename": "walking_039.jpg",
+        "category": "walking",
+        "md5": "8a763a395a1db0eeacf18fcb211cabb2",
+        "dhash": "1225250624248630",
+        "split_path": "datasets\\fitness\\processed\\test\\walking\\walking_039.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_031.jpg",
+        "filename": "walking_031.jpg",
+        "category": "walking",
+        "md5": "b35d6f36b1ba09e1ec638fb44088786c",
+        "dhash": "24585a9c5a588c30",
+        "split_path": "datasets\\fitness\\processed\\test\\walking\\walking_031.jpg"
+      },
+      {
+        "source_path": "D:\\GETFIT\\ai-training\\datasets\\fitness\\raw\\walking\\walking_027.jpg",
+        "filename": "walking_027.jpg",
+        "category": "walking",
+        "md5": "9520b0374958f7bfc4422f41e1f6887d",
+        "dhash": "3048484c484c5430",
+        "split_path": "datasets\\fitness\\processed\\test\\walking\\walking_027.jpg"
+      }
+    ]
+  }
+}

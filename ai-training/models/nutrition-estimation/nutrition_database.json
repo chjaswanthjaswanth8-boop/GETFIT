@@ -1,0 +1,474 @@
+{
+  "database_version": "getfit_nutrition_v1.0",
+  "sources": [
+    "USDA FoodData Central (FDC)",
+    "Indian Food Composition Tables (IFCT) - National Institute of Nutrition (ICMR-NIN)",
+    "Nutrition5k Dataset (Google Research)"
+  ],
+  "categories": [
+    "grains_and_cereals",
+    "breads_and_flatbreads",
+    "legumes_and_pulses",
+    "dairy_and_alternatives",
+    "poultry_and_meat",
+    "eggs",
+    "seafood",
+    "vegetables",
+    "fruits",
+    "nuts_and_seeds",
+    "prepared_dishes"
+  ],
+  "foods": {
+    "plain_white_rice": {
+      "name": "Plain Steamed White Rice",
+      "category": "grains_and_cereals",
+      "cooking_method": "boiled/steamed in water",
+      "standard_serving_g": 150,
+      "density_g_per_ml": 0.85,
+      "per_100g": {
+        "calories_kcal": 130.0,
+        "protein_g": 2.7,
+        "carbs_g": 28.2,
+        "fat_g": 0.3,
+        "fiber_g": 0.4
+      },
+      "notes": "Low fat, high glycemic complex carbohydrates"
+    },
+    "fried_rice": {
+      "name": "Vegetable Fried Rice",
+      "category": "grains_and_cereals",
+      "cooking_method": "stir-fried with sesame oil & vegetables",
+      "standard_serving_g": 200,
+      "density_g_per_ml": 0.90,
+      "per_100g": {
+        "calories_kcal": 178.0,
+        "protein_g": 3.8,
+        "carbs_g": 28.6,
+        "fat_g": 5.4,
+        "fiber_g": 1.6
+      },
+      "notes": "Higher fat and caloric density than plain rice due to cooking oil"
+    },
+    "ghee_rice": {
+      "name": "Neychoru (Ghee Rice)",
+      "category": "grains_and_cereals",
+      "cooking_method": "sautéed with pure desi ghee and aromatic spices",
+      "standard_serving_g": 180,
+      "density_g_per_ml": 0.92,
+      "per_100g": {
+        "calories_kcal": 224.0,
+        "protein_g": 3.2,
+        "carbs_g": 30.5,
+        "fat_g": 9.8,
+        "fiber_g": 0.8
+      },
+      "notes": "Significantly higher saturated fat and calorie content from clarified butter"
+    },
+    "brown_rice": {
+      "name": "Steamed Brown Rice",
+      "category": "grains_and_cereals",
+      "cooking_method": "boiled",
+      "standard_serving_g": 150,
+      "density_g_per_ml": 0.82,
+      "per_100g": {
+        "calories_kcal": 111.0,
+        "protein_g": 2.6,
+        "carbs_g": 23.0,
+        "fat_g": 0.9,
+        "fiber_g": 1.8
+      },
+      "notes": "Whole grain with intact bran layer, providing higher fiber and lower GI"
+    },
+    "chapati": {
+      "name": "Plain Phulka / Chapati (Without Oil)",
+      "category": "breads_and_flatbreads",
+      "cooking_method": "dry tawa roasted and puffed on flame",
+      "standard_serving_g": 40,
+      "density_g_per_ml": 0.70,
+      "per_100g": {
+        "calories_kcal": 264.0,
+        "protein_g": 9.2,
+        "carbs_g": 55.4,
+        "fat_g": 1.2,
+        "fiber_g": 9.5
+      },
+      "notes": "1 standard medium chapati (~35g) has ~92 kcal, 3.2g protein, 0.4g fat"
+    },
+    "butter_roti": {
+      "name": "Butter Tandoori Roti",
+      "category": "breads_and_flatbreads",
+      "cooking_method": "tandoor baked with melted butter brush",
+      "standard_serving_g": 60,
+      "density_g_per_ml": 0.75,
+      "per_100g": {
+        "calories_kcal": 315.0,
+        "protein_g": 8.5,
+        "carbs_g": 51.0,
+        "fat_g": 8.8,
+        "fiber_g": 7.2
+      },
+      "notes": "Additional fat from butter topping elevates caloric yield"
+    },
+    "plain_paratha": {
+      "name": "Lachha / Plain Paratha",
+      "category": "breads_and_flatbreads",
+      "cooking_method": "shallow fried with ghee/oil on griddle",
+      "standard_serving_g": 80,
+      "density_g_per_ml": 0.80,
+      "per_100g": {
+        "calories_kcal": 332.0,
+        "protein_g": 7.1,
+        "carbs_g": 46.8,
+        "fat_g": 13.5,
+        "fiber_g": 5.8
+      },
+      "notes": "Layered flatbread with internal and surface oil absorption"
+    },
+    "idli": {
+      "name": "Steamed Rice & Urad Dal Idli",
+      "category": "prepared_dishes",
+      "cooking_method": "steam-cooked fermented batter",
+      "standard_serving_g": 60,
+      "density_g_per_ml": 0.78,
+      "per_100g": {
+        "calories_kcal": 142.0,
+        "protein_g": 4.5,
+        "carbs_g": 29.8,
+        "fat_g": 0.6,
+        "fiber_g": 1.4
+      },
+      "notes": "1 standard medium idli (~45g) is ~64 kcal; fermented for enhanced gut bioavailability"
+    },
+    "plain_dosa": {
+      "name": "Sada Dosa (Crispy Crepe)",
+      "category": "prepared_dishes",
+      "cooking_method": "griddle cooked with light oil",
+      "standard_serving_g": 90,
+      "density_g_per_ml": 0.65,
+      "per_100g": {
+        "calories_kcal": 210.0,
+        "protein_g": 4.2,
+        "carbs_g": 34.0,
+        "fat_g": 6.5,
+        "fiber_g": 1.2
+      },
+      "notes": "Crisp fermented crepe roasted on tawa"
+    },
+    "masala_dosa": {
+      "name": "Masala Dosa (With Spiced Potato Filling)",
+      "category": "prepared_dishes",
+      "cooking_method": "griddle cooked with potato masala stuffing",
+      "standard_serving_g": 180,
+      "density_g_per_ml": 0.75,
+      "per_100g": {
+        "calories_kcal": 232.0,
+        "protein_g": 4.6,
+        "carbs_g": 36.5,
+        "fat_g": 7.8,
+        "fiber_g": 2.6
+      },
+      "notes": "Includes spiced mashed potatoes and mustard seed tempering"
+    },
+    "sambar": {
+      "name": "South Indian Vegetable Sambar",
+      "category": "legumes_and_pulses",
+      "cooking_method": "boiled toor dal with mixed vegetables and tamarind",
+      "standard_serving_g": 180,
+      "density_g_per_ml": 1.02,
+      "per_100g": {
+        "calories_kcal": 65.0,
+        "protein_g": 3.1,
+        "carbs_g": 10.4,
+        "fat_g": 1.2,
+        "fiber_g": 2.8
+      },
+      "notes": "Nutrient-dense, high micronutrient broth rich in drumstick, okra and carrots"
+    },
+    "dal_tadka": {
+      "name": "Yellow Dal Tadka (Toor / Moong)",
+      "category": "legumes_and_pulses",
+      "cooking_method": "pressure cooked lentils tempered with ghee, cumin & garlic",
+      "standard_serving_g": 180,
+      "density_g_per_ml": 1.05,
+      "per_100g": {
+        "calories_kcal": 118.0,
+        "protein_g": 6.8,
+        "carbs_g": 15.6,
+        "fat_g": 3.2,
+        "fiber_g": 4.2
+      },
+      "notes": "Excellent vegetarian source of plant protein and dietary fiber"
+    },
+    "raw_paneer": {
+      "name": "Fresh Cow Milk Paneer (Cottage Cheese)",
+      "category": "dairy_and_alternatives",
+      "cooking_method": "fresh unaged pressed curd",
+      "standard_serving_g": 100,
+      "density_g_per_ml": 0.95,
+      "per_100g": {
+        "calories_kcal": 265.0,
+        "protein_g": 18.3,
+        "carbs_g": 3.4,
+        "fat_g": 20.8,
+        "fiber_g": 0.0
+      },
+      "notes": "High casein protein and calcium content"
+    },
+    "paneer_butter_masala": {
+      "name": "Paneer Butter Masala Curry",
+      "category": "prepared_dishes",
+      "cooking_method": "simmered in rich tomato, butter, and cashew cream gravy",
+      "standard_serving_g": 200,
+      "density_g_per_ml": 1.08,
+      "per_100g": {
+        "calories_kcal": 215.0,
+        "protein_g": 7.4,
+        "carbs_g": 9.2,
+        "fat_g": 16.5,
+        "fiber_g": 1.5
+      },
+      "notes": "Substantially higher fat from butter and cashew paste gravy"
+    },
+    "palak_paneer": {
+      "name": "Palak Paneer (Spinach Cottage Cheese)",
+      "category": "prepared_dishes",
+      "cooking_method": "simmered in pureed spinach gravy with mild cream",
+      "standard_serving_g": 200,
+      "density_g_per_ml": 1.06,
+      "per_100g": {
+        "calories_kcal": 145.0,
+        "protein_g": 8.6,
+        "carbs_g": 5.4,
+        "fat_g": 10.2,
+        "fiber_g": 3.1
+      },
+      "notes": "Lower calories than butter masala; rich in iron and folate from spinach"
+    },
+    "grilled_chicken_breast": {
+      "name": "Grilled Skinless Chicken Breast",
+      "category": "poultry_and_meat",
+      "cooking_method": "grilled/seared with minimal oil spray",
+      "standard_serving_g": 150,
+      "density_g_per_ml": 0.98,
+      "per_100g": {
+        "calories_kcal": 165.0,
+        "protein_g": 31.0,
+        "carbs_g": 0.0,
+        "fat_g": 3.6,
+        "fiber_g": 0.0
+      },
+      "notes": "Gold standard lean bodybuilding protein source, 0g carbohydrates"
+    },
+    "butter_chicken": {
+      "name": "Murgh Makhani (Butter Chicken)",
+      "category": "prepared_dishes",
+      "cooking_method": "tandoor chicken pieces cooked in rich tomato butter cream",
+      "standard_serving_g": 220,
+      "density_g_per_ml": 1.06,
+      "per_100g": {
+        "calories_kcal": 230.0,
+        "protein_g": 14.8,
+        "carbs_g": 6.5,
+        "fat_g": 16.2,
+        "fiber_g": 1.1
+      },
+      "notes": "Substantial calorie increment due to butter and dairy cream emulsification"
+    },
+    "boiled_egg": {
+      "name": "Hard Boiled Whole Chicken Egg",
+      "category": "eggs",
+      "cooking_method": "boiled in shell",
+      "standard_serving_g": 50,
+      "density_g_per_ml": 1.02,
+      "per_100g": {
+        "calories_kcal": 155.0,
+        "protein_g": 12.6,
+        "carbs_g": 1.1,
+        "fat_g": 10.6,
+        "fiber_g": 0.0
+      },
+      "notes": "1 large whole egg (~50g) is ~78 kcal, 6.3g complete protein, choline rich"
+    },
+    "egg_white": {
+      "name": "Cooked Egg White Only",
+      "category": "eggs",
+      "cooking_method": "boiled or scrambled without yolk",
+      "standard_serving_g": 66,
+      "density_g_per_ml": 1.01,
+      "per_100g": {
+        "calories_kcal": 52.0,
+        "protein_g": 10.9,
+        "carbs_g": 0.7,
+        "fat_g": 0.2,
+        "fiber_g": 0.0
+      },
+      "notes": "Pure albumin protein; virtually zero fat and cholesterol"
+    },
+    "egg_omelette": {
+      "name": "Masala Egg Omelette (2 Eggs)",
+      "category": "eggs",
+      "cooking_method": "pan-fried with 1 tsp oil, onion, chilies",
+      "standard_serving_g": 120,
+      "density_g_per_ml": 0.88,
+      "per_100g": {
+        "calories_kcal": 182.0,
+        "protein_g": 11.8,
+        "carbs_g": 2.2,
+        "fat_g": 14.0,
+        "fiber_g": 0.4
+      },
+      "notes": "Standard breakfast omelette with cooking fat"
+    },
+    "grilled_salmon": {
+      "name": "Grilled Salmon Fillet",
+      "category": "seafood",
+      "cooking_method": "pan-seared/grilled",
+      "standard_serving_g": 150,
+      "density_g_per_ml": 0.98,
+      "per_100g": {
+        "calories_kcal": 206.0,
+        "protein_g": 22.1,
+        "carbs_g": 0.0,
+        "fat_g": 12.3,
+        "fiber_g": 0.0
+      },
+      "notes": "Rich in heart-healthy EPA/DHA Omega-3 polyunsaturated fatty acids"
+    },
+    "steamed_vegetables": {
+      "name": "Mixed Steamed Vegetables (Broccoli, Carrot, Beans)",
+      "category": "vegetables",
+      "cooking_method": "steamed without oil",
+      "standard_serving_g": 150,
+      "density_g_per_ml": 0.75,
+      "per_100g": {
+        "calories_kcal": 38.0,
+        "protein_g": 2.4,
+        "carbs_g": 7.2,
+        "fat_g": 0.4,
+        "fiber_g": 3.6
+      },
+      "notes": "High micronutrient and dietary fiber density; low caloric load"
+    },
+    "oatmeal": {
+      "name": "Rolled Oats Porridge (Prepared with Water)",
+      "category": "grains_and_cereals",
+      "cooking_method": "boiled in water",
+      "standard_serving_g": 200,
+      "density_g_per_ml": 0.95,
+      "per_100g": {
+        "calories_kcal": 71.0,
+        "protein_g": 2.5,
+        "carbs_g": 12.0,
+        "fat_g": 1.5,
+        "fiber_g": 1.7
+      },
+      "notes": "Rich in beta-glucan soluble fiber for cholesterol and glucose control"
+    },
+    "curd_yogurt": {
+      "name": "Plain Low-Fat Curd (Dahi / Yogurt)",
+      "category": "dairy_and_alternatives",
+      "cooking_method": "fermented cultured milk",
+      "standard_serving_g": 150,
+      "density_g_per_ml": 1.04,
+      "per_100g": {
+        "calories_kcal": 61.0,
+        "protein_g": 3.5,
+        "carbs_g": 4.7,
+        "fat_g": 3.3,
+        "fiber_g": 0.0
+      },
+      "notes": "Natural probiotic; aids digestion and calcium assimilation"
+    },
+    "whole_milk": {
+      "name": "Pasteurized Cow Milk (Whole)",
+      "category": "dairy_and_alternatives",
+      "cooking_method": "boiled",
+      "standard_serving_g": 250,
+      "density_g_per_ml": 1.03,
+      "per_100g": {
+        "calories_kcal": 64.0,
+        "protein_g": 3.3,
+        "carbs_g": 4.8,
+        "fat_g": 3.6,
+        "fiber_g": 0.0
+      },
+      "notes": "Standard glass (250ml) provides ~160 kcal, 8.2g protein, 300mg calcium"
+    },
+    "whole_wheat_bread": {
+      "name": "100% Whole Wheat Bread",
+      "category": "breads_and_flatbreads",
+      "cooking_method": "baked slice",
+      "standard_serving_g": 40,
+      "density_g_per_ml": 0.35,
+      "per_100g": {
+        "calories_kcal": 247.0,
+        "protein_g": 12.0,
+        "carbs_g": 43.0,
+        "fat_g": 3.4,
+        "fiber_g": 6.8
+      },
+      "notes": "1 slice (~35g) has ~86 kcal and 4.2g protein"
+    },
+    "boiled_pasta": {
+      "name": "Durum Wheat Semolina Pasta (Al Dente)",
+      "category": "grains_and_cereals",
+      "cooking_method": "boiled in salted water",
+      "standard_serving_g": 160,
+      "density_g_per_ml": 0.85,
+      "per_100g": {
+        "calories_kcal": 158.0,
+        "protein_g": 5.8,
+        "carbs_g": 31.0,
+        "fat_g": 0.9,
+        "fiber_g": 1.8
+      },
+      "notes": "Standard boiled macaroni/spaghetti without oil or cream sauce"
+    },
+    "raw_almonds": {
+      "name": "Raw California Almonds",
+      "category": "nuts_and_seeds",
+      "cooking_method": "raw unroasted",
+      "standard_serving_g": 30,
+      "density_g_per_ml": 0.60,
+      "per_100g": {
+        "calories_kcal": 579.0,
+        "protein_g": 21.2,
+        "carbs_g": 21.6,
+        "fat_g": 49.9,
+        "fiber_g": 12.5
+      },
+      "notes": "High mono-unsaturated fatty acids and Vitamin E; 1 handful (~28g / 23 almonds) is ~162 kcal"
+    },
+    "banana": {
+      "name": "Fresh Ripe Banana",
+      "category": "fruits",
+      "cooking_method": "raw",
+      "standard_serving_g": 120,
+      "density_g_per_ml": 0.95,
+      "per_100g": {
+        "calories_kcal": 89.0,
+        "protein_g": 1.1,
+        "carbs_g": 22.8,
+        "fat_g": 0.3,
+        "fiber_g": 2.6
+      },
+      "notes": "Fast-digesting pre-workout carbohydrate source rich in potassium"
+    },
+    "apple": {
+      "name": "Fresh Red Apple with Skin",
+      "category": "fruits",
+      "cooking_method": "raw",
+      "standard_serving_g": 150,
+      "density_g_per_ml": 0.85,
+      "per_100g": {
+        "calories_kcal": 52.0,
+        "protein_g": 0.3,
+        "carbs_g": 13.8,
+        "fat_g": 0.2,
+        "fiber_g": 2.4
+      },
+      "notes": "Contains soluble pectin fiber and antioxidant polyphenols"
+    }
+  }
+}
+
