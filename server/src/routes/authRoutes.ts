@@ -6,6 +6,7 @@ import path from 'path';
 import fs from 'fs';
 import { dbGet, dbRun, dbAll } from '../db';
 import { authenticateToken, AuthRequest } from '../middleware/auth';
+import { uploadImage } from '../storageService';
 
 const router = Router();
 const JWT_SECRET = process.env.JWT_SECRET || 'getfit_super_secret_jwt_key_2026_fitness_ai';
@@ -297,7 +298,7 @@ router.post('/upload-background', authenticateToken, upload.single('background')
       return res.status(400).json({ error: 'Please upload an image file' });
     }
 
-    const imageUrl = `/uploads/${req.file.filename}`;
+    const imageUrl = await uploadImage(req.file.path, req.file.filename, req.file.mimetype, 'backgrounds');
     await dbRun('UPDATE users SET background_image = ? WHERE id = ?', [imageUrl, req.user.id]);
 
     res.json({
@@ -316,7 +317,7 @@ router.post('/upload-avatar', authenticateToken, upload.single('avatar'), async 
       return res.status(400).json({ error: 'Please upload an avatar image' });
     }
 
-    const avatarUrl = `/uploads/${req.file.filename}`;
+    const avatarUrl = await uploadImage(req.file.path, req.file.filename, req.file.mimetype, 'avatars');
     await dbRun('UPDATE users SET avatar = ? WHERE id = ?', [avatarUrl, req.user.id]);
 
     res.json({

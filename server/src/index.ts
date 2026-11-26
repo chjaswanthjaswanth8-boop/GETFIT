@@ -3,7 +3,7 @@ import cors from 'cors';
 import dotenv from 'dotenv';
 import path from 'path';
 import fs from 'fs';
-import { initDb } from './db';
+import { initDb, isPostgres, dbGet } from './db';
 
 import authRoutes from './routes/authRoutes';
 import dashboardRoutes from './routes/dashboardRoutes';
@@ -22,9 +22,40 @@ dotenv.config();
 const app = express();
 const PORT = process.env.PORT || 5000;
 
-// Enable CORS for web development and Capacitor mobile app
+// CORS Configuration for Production & Development
+const allowedOrigins = [
+  'http://localhost:5173',
+  'http://localhost:3000',
+  'http://127.0.0.1:5173',
+  process.env.FRONTEND_URL,
+  process.env.CORS_ORIGIN
+].filter(Boolean) as string[];
+
 app.use(cors({
-  origin: '*',
+  origin: (origin, callback) => {
+    // Allow non-browser requests (mobile apps, Capacitor, curl)
+    if (!origin) return callback(null, true);
+
+    // In non-production or if wildcards permitted
+    if (process.env.NODE_ENV !== 'production' || process.env.CORS_ALLOW_ALL === 'true') {
+      return callback(null, true);
+    }
+
+    try {
+      const url = new URL(origin);
+      const isAllowed = allowedOrigins.some(o => o === origin) ||
+        url.hostname.endsWith('.vercel.app');
+
+      if (isAllowed) {
+        return callback(null, true);
+      }
+    } catch {
+      // invalid URL origin
+    }
+
+    return callback(new Error(`Origin ${origin} not allowed by CORS`));
+  },
+  credentials: true,
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'],
   allowedHeaders: ['Content-Type', 'Authorization', 'x-custom-api-key']
 }));
@@ -40,6 +71,35 @@ if (!fs.existsSync(uploadsDir)) {
 
 // Serve uploaded files statically
 app.use('/uploads', express.static(uploadsDir));
+
+// Health Check Endpoint (Required for Render & Cloud Monitoring)
+app.get(['/health', '/api/health'], async (_req, res) => {
+  try {
+    let dbStatus = 'healthy';
+    let dbType = isPostgres ? 'postgresql' : 'sqlite';
+    try {
+      await dbGet('SELECT 1');
+    } catch (e: any) {
+      dbStatus = `degraded: ${e.message}`;
+    }
+
+    res.json({
+      status: dbStatus === 'healthy' ? 'healthy' : 'degraded',
+      service: 'GETFIT Cloud API',
+      version: '1.0.0',
+      uptime_seconds: Math.floor(process.uptime()),
+      timestamp: new Date().toISOString(),
+      database: {
+        type: dbType,
+        status: dbStatus
+      },
+      storage: process.env.SUPABASE_URL ? 'supabase_cloud' : 'local_disk',
+      environment: process.env.NODE_ENV || 'production'
+    });
+  } catch (err: any) {
+    res.status(500).json({ status: 'unhealthy', error: err.message });
+  }
+});
 
 // Mount API routes
 app.use('/api/auth', authRoutes);

@@ -1,39 +1,115 @@
 import sqlite3 from 'sqlite3';
+import { Pool } from 'pg';
 import path from 'path';
 import fs from 'fs';
 
-const dbDir = path.resolve(__dirname, '..', 'data');
-if (!fs.existsSync(dbDir)) {
-  fs.mkdirSync(dbDir, { recursive: true });
+// Determine Database Engine: PostgreSQL (Supabase/Cloud) or SQLite (Local)
+const databaseUrl = process.env.DATABASE_URL || process.env.SUPABASE_DB_URL;
+export const isPostgres = Boolean(databaseUrl);
+
+let pgPool: Pool | null = null;
+let sqliteDb: sqlite3.Database | null = null;
+
+if (isPostgres) {
+  console.log('🐘 Initializing PostgreSQL Cloud Database connection...');
+  pgPool = new Pool({
+    connectionString: databaseUrl,
+    ssl: databaseUrl?.includes('localhost') ? false : { rejectUnauthorized: false },
+    max: 10,
+    idleTimeoutMillis: 30000,
+    connectionTimeoutMillis: 10000
+  });
+
+  pgPool.on('error', (err) => {
+    console.error('Unexpected PostgreSQL Pool Error:', err);
+  });
+} else {
+  console.log('📁 Initializing local SQLite database...');
+  const dbDir = path.resolve(__dirname, '..', 'data');
+  if (!fs.existsSync(dbDir)) {
+    fs.mkdirSync(dbDir, { recursive: true });
+  }
+  const dbPath = path.join(dbDir, 'getfit.db');
+  sqliteDb = new sqlite3.Database(dbPath);
+  sqliteDb.run('PRAGMA foreign_keys = ON');
 }
 
-const dbPath = path.join(dbDir, 'getfit.db');
-const db = new sqlite3.Database(dbPath);
+/**
+ * Normalizes SQL from SQLite convention ('?') to PostgreSQL convention ('$1', '$2', ...)
+ * and handles dialect variations.
+ */
+function normalizeSql(sql: string): string {
+  if (!isPostgres) return sql;
 
-// Enable Foreign Keys
-db.run('PRAGMA foreign_keys = ON');
+  let paramIndex = 1;
+  let converted = sql
+    .replace(/\?/g, () => `$${paramIndex++}`)
+    .replace(/datetime\('now'\)/gi, 'CURRENT_TIMESTAMP');
 
-export function dbRun(sql: string, params: any[] = []): Promise<{ lastID: number; changes: number }> {
+  // If INSERT statement without RETURNING, append RETURNING id for lastID compatibility
+  const trimmed = converted.trim();
+  if (/^INSERT\s+INTO/i.test(trimmed) && !/RETURNING/i.test(trimmed)) {
+    converted = `${trimmed} RETURNING id`;
+  }
+
+  return converted;
+}
+
+export async function dbRun(
+  sql: string,
+  params: any[] = []
+): Promise<{ lastID: number; changes: number }> {
+  if (isPostgres && pgPool) {
+    const query = normalizeSql(sql);
+    const result = await pgPool.query(query, params);
+    const lastID = result.rows && result.rows[0]?.id ? Number(result.rows[0].id) : 0;
+    return {
+      lastID,
+      changes: result.rowCount || 0
+    };
+  }
+
   return new Promise((resolve, reject) => {
-    db.run(sql, params, function (err) {
+    if (!sqliteDb) return reject(new Error('SQLite DB not initialized'));
+    sqliteDb.run(sql, params, function (err) {
       if (err) return reject(err);
       resolve({ lastID: this.lastID, changes: this.changes });
     });
   });
 }
 
-export function dbGet<T = any>(sql: string, params: any[] = []): Promise<T | undefined> {
+export async function dbGet<T = any>(
+  sql: string,
+  params: any[] = []
+): Promise<T | undefined> {
+  if (isPostgres && pgPool) {
+    const query = normalizeSql(sql);
+    const result = await pgPool.query(query, params);
+    return result.rows[0] as T;
+  }
+
   return new Promise((resolve, reject) => {
-    db.get(sql, params, (err, row) => {
+    if (!sqliteDb) return reject(new Error('SQLite DB not initialized'));
+    sqliteDb.get(sql, params, (err, row) => {
       if (err) return reject(err);
       resolve(row as T);
     });
   });
 }
 
-export function dbAll<T = any>(sql: string, params: any[] = []): Promise<T[]> {
+export async function dbAll<T = any>(
+  sql: string,
+  params: any[] = []
+): Promise<T[]> {
+  if (isPostgres && pgPool) {
+    const query = normalizeSql(sql);
+    const result = await pgPool.query(query, params);
+    return (result.rows || []) as T[];
+  }
+
   return new Promise((resolve, reject) => {
-    db.all(sql, params, (err, rows) => {
+    if (!sqliteDb) return reject(new Error('SQLite DB not initialized'));
+    sqliteDb.all(sql, params, (err, rows) => {
       if (err) return reject(err);
       resolve(rows as T[]);
     });
@@ -41,6 +117,20 @@ export function dbAll<T = any>(sql: string, params: any[] = []): Promise<T[]> {
 }
 
 export async function initDb() {
+  if (isPostgres && pgPool) {
+    try {
+      const client = await pgPool.connect();
+      const res = await client.query('SELECT NOW() as current_time');
+      console.log('✅ Connected to Cloud PostgreSQL (Supabase) at:', res.rows[0]?.current_time);
+      client.release();
+    } catch (err: any) {
+      console.error('❌ Failed to connect to PostgreSQL database:', err.message);
+      throw err;
+    }
+    return;
+  }
+
+  // SQLite Schema Initialization for local development
   await dbRun(`
     CREATE TABLE IF NOT EXISTS users (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -225,5 +315,4 @@ export async function initDb() {
   console.log('✅ SQLite Database schema initialized successfully');
 }
 
-export default db;
-
+export default sqliteDb;

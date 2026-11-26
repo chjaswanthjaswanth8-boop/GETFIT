@@ -5,6 +5,7 @@ import fs from 'fs';
 import { authenticateToken, AuthRequest } from '../middleware/auth';
 import { dbGet, dbRun, dbAll } from '../db';
 import { analyzeFoodImage } from '../aiService';
+import { uploadImage } from '../storageService';
 
 const router = Router();
 
@@ -47,7 +48,7 @@ router.post('/analyze-photo', authenticateToken, upload.single('image'), async (
     }
 
     const imagePath = req.file.path;
-    const imageUrl = `/uploads/${req.file.filename}`;
+    const imageUrl = await uploadImage(imagePath, req.file.filename, req.file.mimetype, 'food');
 
     const analysis = await analyzeFoodImage(imagePath, req.file.mimetype);
 

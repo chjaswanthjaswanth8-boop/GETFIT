@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { User } from '../types';
-import { api, getAuthToken, setAuthToken } from '../services/api';
+import { api, getAuthToken, setAuthToken, getMediaUrl } from '../services/api';
 
 interface AuthContextType {
   user: User | null;
@@ -27,8 +27,9 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   });
 
   const setBackgroundImage = (url: string) => {
-    setBackgroundImageState(url);
-    localStorage.setItem('getfit_bg_image', url);
+    const resolvedUrl = getMediaUrl(url);
+    setBackgroundImageState(resolvedUrl);
+    localStorage.setItem('getfit_bg_image', resolvedUrl);
   };
 
   const refreshProfile = async () => {

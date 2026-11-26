@@ -5,6 +5,7 @@ import fs from 'fs';
 import { authenticateToken, AuthRequest } from '../middleware/auth';
 import { dbGet, dbAll, dbRun } from '../db';
 import { askFitnessAssistant, analyzeFoodImage, analyzeFitnessPhoto, compareBodyProgress } from '../aiService';
+import { uploadImage } from '../storageService';
 
 const router = Router();
 
@@ -34,7 +35,7 @@ router.post('/food/analyze-image', authenticateToken, upload.single('image'), as
     }
 
     const imagePath = req.file.path;
-    const imageUrl = `/uploads/${req.file.filename}`;
+    const imageUrl = await uploadImage(imagePath, req.file.filename, req.file.mimetype, 'food');
     const customApiKey = req.headers['x-custom-api-key'] as string;
 
     const result = await analyzeFoodImage(imagePath, req.file.mimetype, customApiKey);
@@ -58,7 +59,7 @@ router.post('/fitness/analyze-image', authenticateToken, upload.single('image'),
 
     const category = (req.body.category || 'workout_posture') as 'body_progress' | 'workout_posture' | 'exercise_id';
     const imagePath = req.file.path;
-    const imageUrl = `/uploads/${req.file.filename}`;
+    const imageUrl = await uploadImage(imagePath, req.file.filename, req.file.mimetype, 'fitness');
     const customApiKey = req.headers['x-custom-api-key'] as string;
 
     const result = await analyzeFitnessPhoto(imagePath, category, undefined, req.file.mimetype, customApiKey);
@@ -81,7 +82,7 @@ router.post('/fitness/analyze-posture', authenticateToken, upload.single('image'
     }
 
     const imagePath = req.file.path;
-    const imageUrl = `/uploads/${req.file.filename}`;
+    const imageUrl = await uploadImage(imagePath, req.file.filename, req.file.mimetype, 'food');
     const customApiKey = req.headers['x-custom-api-key'] as string;
 
     const result = await analyzeFitnessPhoto(imagePath, 'workout_posture', undefined, req.file.mimetype, customApiKey);

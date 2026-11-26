@@ -5,6 +5,7 @@ import fs from 'fs';
 import { authenticateToken, AuthRequest } from '../middleware/auth';
 import { dbGet, dbRun, dbAll } from '../db';
 import { compareBodyProgress, analyzeFitnessPhoto } from '../aiService';
+import { uploadImage } from '../storageService';
 
 const router = Router();
 
@@ -71,7 +72,7 @@ router.post('/upload', authenticateToken, upload.single('image'), async (req: Au
     const userId = req.user.id;
     const { date, weight, posture_notes, muscle_notes, shape_notes } = req.body;
     const photoDate = date || new Date().toISOString().split('T')[0];
-    const imageUrl = `/uploads/${req.file.filename}`;
+    const imageUrl = await uploadImage(req.file.path, req.file.filename, req.file.mimetype, 'body');
     const weightVal = weight ? Number(weight) : (req.user.weight || 75);
 
     // If weight entered, update profile and weight log

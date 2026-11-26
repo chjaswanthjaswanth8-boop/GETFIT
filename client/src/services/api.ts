@@ -1,4 +1,22 @@
-const API_BASE = '/api';
+// Dynamic API base URL: Uses VITE_API_BASE_URL in production (Vercel) or relative /api in development
+const rawBaseUrl = import.meta.env.VITE_API_BASE_URL;
+const API_BASE = rawBaseUrl ? `${rawBaseUrl.replace(/\/$/, '')}/api` : '/api';
+
+/**
+ * Normalizes media URLs for uploaded photos (avatars, background images, food images).
+ * If the URL is already an absolute cloud URL (Supabase Storage), it is returned directly.
+ * If it's a relative /uploads/... path, it attaches the backend base URL when deployed.
+ */
+export function getMediaUrl(url?: string): string {
+  if (!url) return '';
+  if (url.startsWith('http://') || url.startsWith('https://') || url.startsWith('data:')) {
+    return url;
+  }
+  if (rawBaseUrl && url.startsWith('/')) {
+    return `${rawBaseUrl.replace(/\/$/, '')}${url}`;
+  }
+  return url;
+}
 
 export function getAuthToken(): string | null {
   return localStorage.getItem('getfit_token');

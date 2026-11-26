@@ -14,10 +14,11 @@ dist/
 build/
 *.tsbuildinfo
 
-# SQLite Database and User Uploads
+# SQLite Database, Exports, and User Uploads
 server/data/*.db
 server/data/*.sqlite
 server/data/*.sqlite3
+server/data/*.sql
 server/uploads/*
 !server/uploads/.gitkeep
 

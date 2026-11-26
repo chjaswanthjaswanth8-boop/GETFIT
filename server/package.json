@@ -9,13 +9,15 @@
     "start": "node dist/index.js"
   },
   "dependencies": {
-    "@google/genai": "^0.1.1",
+    "@google/genai": "^3.6.1",
+    "@supabase/supabase-js": "^2.46.2",
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
     "express": "^4.21.1",
     "jsonwebtoken": "^9.0.2",
     "multer": "^1.4.5-lts.1",
+    "pg": "^8.13.1",
     "sqlite3": "^6.0.1"
   },
   "devDependencies": {
@@ -25,6 +27,7 @@
     "@types/jsonwebtoken": "^9.0.7",
     "@types/multer": "^1.4.12",
     "@types/node": "^22.9.0",
+    "@types/pg": "^8.11.10",
     "@types/sqlite3": "^3.1.11",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.6.3"
